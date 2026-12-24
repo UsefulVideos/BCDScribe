@@ -3,6 +3,7 @@ set -euo pipefail
 
 REPOSITORY_DIR="${BCDSCRIBE_REPOSITORY_DIR:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)}"
 APPIMAGE_PATH="${BCDSCRIBE_APPIMAGE_PATH:-$REPOSITORY_DIR/dist/BCDScribe-x86_64.AppImage}"
+EXE_PATH="${BCDSCRIBE_EXE_PATH:-}"
 PKG_PATH="${BCDSCRIBE_PKG_PATH:-}"
 DRY_RUN=0
 
@@ -109,17 +110,34 @@ else
     NOTES_START=(--notes-start-tag "$LATEST_TAG")
 fi
 
-if [[ ! -f "$APPIMAGE_PATH" ]]; then
-    printf 'Release skipped: AppImage not found at %s.\n' "$APPIMAGE_PATH" >&2
-    exit 0
+if [[ -z "$EXE_PATH" ]]; then
+    for candidate in \
+        "$REPOSITORY_DIR/dist/BCDScribe-x86_64.exe" \
+        "$REPOSITORY_DIR/dist/BCDScribe.exe" \
+        "$REPOSITORY_DIR/build-mingw64/BCDScribe.exe" \
+        "$REPOSITORY_DIR/build-mingw64/src/BCDScribe.exe"
+    do
+        if [[ -f "$candidate" ]]; then
+            EXE_PATH="$candidate"
+            break
+        fi
+    done
 fi
 
 if [[ -z "$PKG_PATH" ]]; then
     PKG_PATH="$(ls -t "$REPOSITORY_DIR"/packaging/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
 fi
 
-ASSETS=("$APPIMAGE_PATH")
+ASSETS=()
+[[ -f "$APPIMAGE_PATH" ]] && ASSETS+=("$APPIMAGE_PATH")
+[[ -n "$EXE_PATH" && -f "$EXE_PATH" ]] && ASSETS+=("$EXE_PATH")
 [[ -n "$PKG_PATH" && -f "$PKG_PATH" ]] && ASSETS+=("$PKG_PATH")
+
+if (( ${#ASSETS[@]} == 0 )); then
+    printf 'Release skipped: no release assets found (checked AppImage at %s and Windows .exe candidates).\n' \
+        "$APPIMAGE_PATH" >&2
+    exit 0
+fi
 
 if (( DRY_RUN )); then
     printf 'Would create %s from commit %s and upload %s\n' "$NEXT_TAG" "$HEAD_COMMIT" "${ASSETS[*]}"

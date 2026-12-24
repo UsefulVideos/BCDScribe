@@ -24,6 +24,27 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
+# Detect MinGW cross-compilation (including Martchus / ownstuff toolchain files)
+set(BCDSCRIBE_IS_MINGW FALSE)
+if(MINGW OR CMAKE_SYSTEM_NAME STREQUAL "Windows" OR CMAKE_C_COMPILER MATCHES "mingw32")
+    set(BCDSCRIBE_IS_MINGW TRUE)
+endif()
+
+if(BCDSCRIBE_IS_MINGW)
+    if(NOT DEFINED CMAKE_FIND_ROOT_PATH_MODE_PROGRAM)
+        set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+    endif()
+    if(NOT DEFINED CMAKE_FIND_ROOT_PATH_MODE_LIBRARY)
+        set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+    endif()
+    if(NOT DEFINED CMAKE_FIND_ROOT_PATH_MODE_INCLUDE)
+        set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+    endif()
+    if(NOT DEFINED CMAKE_FIND_ROOT_PATH_MODE_PACKAGE)
+        set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
+    endif()
+endif()
+
 # Find Qt6 components
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets)
 
@@ -49,7 +70,13 @@ target_compile_definitions(BCDScribe PRIVATE
     BCDSCRIBE_GITHUB_REPOSITORY="${BCDSCRIBE_GITHUB_REPOSITORY}"
 )
 
-if(UNIX AND NOT APPLE)
+if(BCDSCRIBE_IS_MINGW)
+    target_compile_definitions(BCDScribe PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
+    if(MINGW)
+        # Prefer static libgcc/libstdc++ when cross-compiling so Windows/Wine runs without extra runtime DLLs
+        target_link_options(BCDScribe PRIVATE -static-libgcc -static-libstdc++)
+    endif()
+elseif(UNIX AND NOT APPLE)
     find_package(PkgConfig QUIET)
     if(PkgConfig_FOUND)
         pkg_check_modules(HIVEX QUIET hivex)
@@ -65,7 +92,7 @@ elseif(WIN32)
     target_compile_definitions(BCDScribe PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
 endif()
 
-if(BUILD_TESTING)
+if(BUILD_TESTING AND NOT (CMAKE_CROSSCOMPILING AND BCDSCRIBE_IS_MINGW))
     add_executable(BCDScribeDeviceDescriptorTests
         bcddevice.h
         bcddevice.cpp
@@ -83,7 +110,7 @@ endif()
 install(TARGETS BCDScribe
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
-if(UNIX AND NOT APPLE)
+if(UNIX AND NOT APPLE AND NOT BCDSCRIBE_IS_MINGW)
     install(FILES BCDScribe.desktop
         DESTINATION ${CMAKE_INSTALL_DATADIR}/applications
     )
@@ -92,7 +119,7 @@ if(UNIX AND NOT APPLE)
     )
 endif()
 
-if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND
+if(CMAKE_HOST_SYSTEM_NAME STREQUAL "Linux" AND NOT BCDSCRIBE_IS_MINGW AND
    CMAKE_SYSTEM_PROCESSOR MATCHES "^(x86_64|amd64|AMD64)$")
     add_custom_target(build_appimage ALL
         COMMAND ${CMAKE_COMMAND} -E env
@@ -105,7 +132,7 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND
     add_dependencies(build_appimage BCDScribe)
 endif()
 
-if(GIT_FOUND AND UNIX AND NOT APPLE)
+if(GIT_FOUND AND UNIX AND NOT APPLE AND NOT BCDSCRIBE_IS_MINGW)
     add_custom_target(git_update ALL
         COMMAND ${CMAKE_COMMAND} -E env
             BCDSCRIBE_REPOSITORY_DIR=${CMAKE_CURRENT_SOURCE_DIR}
