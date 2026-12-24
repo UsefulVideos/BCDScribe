@@ -3,8 +3,12 @@
     "tasks": [
         {
             "type": "shell",
-            "label": "Configure & Build BCDScribe",
-            "command": "bash -lc 'set -e; mkdir -p build; if [ -f build/CMakeCache.txt ] && grep -q \"CMAKE_GENERATOR:INTERNAL=Ninja\" build/CMakeCache.txt; then rm -rf build && mkdir -p build; fi; cmake -S . -B build -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make && cmake --build build -j$(nproc)'",
+            "label": "Build BCDScribe (Linux + Windows)",
+            "dependsOn": [
+                "Configure & Build BCDScribe",
+                "Configure & Build BCDScribe (MinGW-w64)"
+            ],
+            "dependsOrder": "sequence",
             "group": {
                 "kind": "build",
                 "isDefault": true
@@ -17,8 +21,22 @@
         },
         {
             "type": "shell",
+            "label": "Configure & Build BCDScribe",
+            "command": "bash -lc 'set -e; mkdir -p build; if [ -f build/CMakeCache.txt ] && grep -q \"CMAKE_GENERATOR:INTERNAL=Ninja\" build/CMakeCache.txt; then rm -rf build && mkdir -p build; fi; cmake -S . -B build -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make && cmake --build build -j$(nproc)'",
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        },
+        {
+            "type": "shell",
             "label": "Configure & Build BCDScribe (MinGW-w64)",
-            "command": "bash -lc 'set -e; mkdir -p build-mingw64; if [ -f build-mingw64/CMakeCache.txt ] && grep -q \"CMAKE_GENERATOR:INTERNAL=Ninja\" build-mingw64/CMakeCache.txt; then rm -rf build-mingw64 && mkdir -p build-mingw64; fi; if command -v x86_64-w64-mingw32-cmake >/dev/null 2>&1; then x86_64-w64-mingw32-cmake -S . -B build-mingw64 -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make -DBUILD_TESTING=OFF; else cmake -S . -B build-mingw64 -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make -DCMAKE_SYSTEM_NAME=Windows -DCMAKE_C_COMPILER=x86_64-w64-mingw32-gcc -DCMAKE_CXX_COMPILER=x86_64-w64-mingw32-g++ -DCMAKE_FIND_ROOT_PATH=/usr/x86_64-w64-mingw32 -DBUILD_TESTING=OFF; fi && cmake --build build-mingw64 -j$(nproc)'",
+            "command": "bash -lc 'set -e; mkdir -p build-mingw64; if [ -f build-mingw64/CMakeCache.txt ] && grep -q \"CMAKE_GENERATOR:INTERNAL=Ninja\" build-mingw64/CMakeCache.txt; then rm -rf build-mingw64 && mkdir -p build-mingw64; fi; if command -v x86_64-w64-mingw32-cmake >/dev/null 2>&1; then x86_64-w64-mingw32-cmake -S . -B build-mingw64 -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make -DBUILD_TESTING=OFF; else cmake -S . -B build-mingw64 -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make -DCMAKE_SYSTEM_NAME=Windows -DCMAKE_C_COMPILER=x86_64-w64-mingw32-gcc -DCMAKE_CXX_COMPILER=x86_64-w64-mingw32-g++ -DCMAKE_FIND_ROOT_PATH=/usr/x86_64-w64-mingw32 -DBUILD_TESTING=OFF; fi && cmake --build build-mingw64 -j$(nproc) && mkdir -p dist && cp -f build-mingw64/BCDScribe.exe dist/BCDScribe-x86_64.exe'",
             "group": {
                 "kind": "build",
                 "isDefault": false
