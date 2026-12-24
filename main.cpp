@@ -76,13 +76,18 @@ bool isConsoleInvocation(const QStringList &arguments) {
 }
 
 bool shouldUseWaylandPortal() {
+#ifdef Q_OS_LINUX
     const QString platform = qEnvironmentVariable("QT_QPA_PLATFORM").trimmed().toLower();
     if (!platform.isEmpty())
         return platform.startsWith(QStringLiteral("wayland"));
     return !qEnvironmentVariable("WAYLAND_DISPLAY").trimmed().isEmpty();
+#else
+    return false;
+#endif
 }
 
 bool portalThemePluginAvailable() {
+#ifdef Q_OS_LINUX
     QStringList pluginPaths = QCoreApplication::libraryPaths();
     pluginPaths.append(QLibraryInfo::path(QLibraryInfo::PluginsPath));
     const QString configuredPaths = qEnvironmentVariable("QT_PLUGIN_PATH").trimmed();
@@ -94,12 +99,15 @@ bool portalThemePluginAvailable() {
                 QStringLiteral("platformthemes/libqxdgdesktopportal.so"))))
             return true;
     }
+#endif
     return false;
 }
 
 void configureWaylandPortalTheme() {
+#ifdef Q_OS_LINUX
     if (shouldUseWaylandPortal() && portalThemePluginAvailable())
         qputenv("QT_QPA_PLATFORMTHEME", QByteArrayLiteral("xdgdesktopportal"));
+#endif
 }
 
 }
