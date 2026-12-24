@@ -4,7 +4,7 @@
         {
             "type": "shell",
             "label": "Configure & Build BCDScribe",
-            "command": "mkdir -p build && cd build && cmake .. && make",
+            "command": "mkdir -p build && cmake -S . -B build -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make && cmake --build build -j$(nproc)",
             "group": {
                 "kind": "build",
                 "isDefault": true

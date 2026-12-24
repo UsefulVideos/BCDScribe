@@ -3,6 +3,7 @@ set -euo pipefail
 
 REPOSITORY_DIR="${BCDSCRIBE_REPOSITORY_DIR:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)}"
 APPIMAGE_PATH="${BCDSCRIBE_APPIMAGE_PATH:-$REPOSITORY_DIR/dist/BCDScribe-x86_64.AppImage}"
+PKGBUILD_PATH="${BCDSCRIBE_PKGBUILD_PATH:-$REPOSITORY_DIR/packaging/PKGBUILD}"
 DRY_RUN=0
 
 for argument in "$@"; do
@@ -113,13 +114,16 @@ if [[ ! -f "$APPIMAGE_PATH" ]]; then
     exit 0
 fi
 
+ASSETS=("$APPIMAGE_PATH")
+[[ -f "$PKGBUILD_PATH" ]] && ASSETS+=("$PKGBUILD_PATH")
+
 if (( DRY_RUN )); then
-    printf 'Would create %s from commit %s and upload %s\n' "$NEXT_TAG" "$HEAD_COMMIT" "$APPIMAGE_PATH"
+    printf 'Would create %s from commit %s and upload %s\n' "$NEXT_TAG" "$HEAD_COMMIT" "${ASSETS[*]}"
     exit 0
 fi
 
 cd "$REPOSITORY_DIR"
-gh release create "$NEXT_TAG" "$APPIMAGE_PATH" \
+gh release create "$NEXT_TAG" "${ASSETS[@]}" \
     --repo "$REPOSITORY" \
     --target "$HEAD_COMMIT" \
     --title "BCDScribe $NEXT_TAG" \
