@@ -1,5 +1,6 @@
 /media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp: /media/Backup/C_Projects/BCDScribe/mainwindow.h \
   /media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/moc_predefs.h \
+  /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/limits.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mm_malloc.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdarg.h \

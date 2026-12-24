@@ -416,6 +416,7 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/qt6/QtGui/qtextoption.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtGui/QPalette \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/QString \
+ /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.h \
  /media/Backup/C_Projects/BCDScribe/bcddevice.h \
  /media/Backup/C_Projects/BCDScribe/vhddevice.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QAbstractItemView \

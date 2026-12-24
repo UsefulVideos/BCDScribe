@@ -417,6 +417,7 @@ CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/qt6/QtGui/qtextoption.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtGui/QPalette \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/QString \
+ /media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/EWIEGA46WW/../../../bcd_win32_hive.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtmochelpers.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtmocconstants.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/q20algorithm.h

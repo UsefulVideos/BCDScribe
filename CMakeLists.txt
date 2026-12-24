@@ -71,6 +71,10 @@ target_compile_definitions(BCDScribe PRIVATE
 )
 
 if(BCDSCRIBE_IS_MINGW)
+    target_sources(BCDScribe PRIVATE
+        bcd_win32_hive.h
+        bcd_win32_hive.cpp
+    )
     target_compile_definitions(BCDScribe PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
     if(MINGW)
         # Prefer static libgcc/libstdc++ when cross-compiling so Windows/Wine runs without extra runtime DLLs
@@ -89,6 +93,10 @@ elseif(UNIX AND NOT APPLE)
     endif()
     target_compile_definitions(BCDScribe PRIVATE BCDSCRIBE_HAVE_HIVEX=1)
 elseif(WIN32)
+    target_sources(BCDScribe PRIVATE
+        bcd_win32_hive.h
+        bcd_win32_hive.cpp
+    )
     target_compile_definitions(BCDScribe PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
 endif()
 

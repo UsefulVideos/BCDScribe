@@ -1,4 +1,9 @@
 #include "mainwindow.h"
+#if defined(BCDSCRIBE_HAVE_HIVEX) && !defined(_WIN32)
+#include <hivex.h>
+#else
+#include "bcd_win32_hive.h"
+#endif
 #include "bcddevice.h"
 #include "vhddevice.h"
 #include <QAbstractItemView>

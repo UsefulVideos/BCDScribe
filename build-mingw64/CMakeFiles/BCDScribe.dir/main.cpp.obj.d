@@ -492,4 +492,5 @@ CMakeFiles/BCDScribe.dir/main.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/qt6/QtGui/qpen.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtGui/qtextoption.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtGui/QPalette \
- /usr/x86_64-w64-mingw32/include/qt6/QtCore/QString
+ /usr/x86_64-w64-mingw32/include/qt6/QtCore/QString \
+ /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.h
