@@ -276,6 +276,12 @@
 	"HEADERS" : 
 	[
 		[
+			"/media/Backup/C_Projects/BCDScribe/bcd_win32_hive.h",
+			"MU",
+			"EWIEGA46WW/moc_bcd_win32_hive.cpp",
+			null
+		],
+		[
 			"/media/Backup/C_Projects/BCDScribe/bcddevice.h",
 			"MU",
 			"EWIEGA46WW/moc_bcddevice.cpp",
@@ -375,6 +381,7 @@
 	"SETTINGS_FILE" : "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/BCDScribe_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[ "/media/Backup/C_Projects/BCDScribe/bcd_win32_hive.cpp", "MU", null ],
 		[ "/media/Backup/C_Projects/BCDScribe/bcddevice.cpp", "MU", null ],
 		[ "/media/Backup/C_Projects/BCDScribe/console.cpp", "MU", null ],
 		[ "/media/Backup/C_Projects/BCDScribe/main.cpp", "MU", null ],

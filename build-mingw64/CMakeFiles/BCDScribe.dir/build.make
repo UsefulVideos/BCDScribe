@@ -178,11 +178,26 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/BCDScribe.dir/vhddevice.cpp.s"
 	/usr/bin/x86_64-w64-mingw32-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/Backup/C_Projects/BCDScribe/vhddevice.cpp -o CMakeFiles/BCDScribe.dir/vhddevice.cpp.s
 
+CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj: CMakeFiles/BCDScribe.dir/flags.make
+CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj: CMakeFiles/BCDScribe.dir/includes_CXX.rsp
+CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj: /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.cpp
+CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj: CMakeFiles/BCDScribe.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj"
+	/usr/bin/x86_64-w64-mingw32-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj -MF CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj.d -o CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj -c /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.cpp
+
+CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.i"
+	/usr/bin/x86_64-w64-mingw32-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.cpp > CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.i
+
+CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.s"
+	/usr/bin/x86_64-w64-mingw32-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.cpp -o CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.s
+
 CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj: CMakeFiles/BCDScribe.dir/flags.make
 CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj: CMakeFiles/BCDScribe.dir/includes_CXX.rsp
 CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj: BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp
 CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj: CMakeFiles/BCDScribe.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj"
 	/usr/bin/x86_64-w64-mingw32-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj -MF CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj.d -o CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj -c /media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp
 
 CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.i: cmake_force
@@ -201,6 +216,7 @@ BCDScribe_OBJECTS = \
 "CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj" \
 "CMakeFiles/BCDScribe.dir/bcddevice.cpp.obj" \
 "CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj" \
+"CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj" \
 "CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj"
 
 # External object files for target BCDScribe
@@ -212,6 +228,7 @@ BCDScribe.exe: CMakeFiles/BCDScribe.dir/console.cpp.obj
 BCDScribe.exe: CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj
 BCDScribe.exe: CMakeFiles/BCDScribe.dir/bcddevice.cpp.obj
 BCDScribe.exe: CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj
+BCDScribe.exe: CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj
 BCDScribe.exe: CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj
 BCDScribe.exe: CMakeFiles/BCDScribe.dir/build.make
 BCDScribe.exe: /usr/x86_64-w64-mingw32/lib/libQt6Widgets.dll.a
@@ -221,7 +238,7 @@ BCDScribe.exe: /usr/x86_64-w64-mingw32/lib/libQt6EntryPoint.a
 BCDScribe.exe: CMakeFiles/BCDScribe.dir/linkLibs.rsp
 BCDScribe.exe: CMakeFiles/BCDScribe.dir/objects1.rsp
 BCDScribe.exe: CMakeFiles/BCDScribe.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable BCDScribe.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable BCDScribe.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/BCDScribe.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

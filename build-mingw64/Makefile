@@ -264,6 +264,30 @@ BCDScribe_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BCDScribe.dir/build.make CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.s
 .PHONY : BCDScribe_autogen/mocs_compilation.cpp.s
 
+bcd_win32_hive.obj: bcd_win32_hive.cpp.obj
+.PHONY : bcd_win32_hive.obj
+
+# target to build an object file
+bcd_win32_hive.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BCDScribe.dir/build.make CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj
+.PHONY : bcd_win32_hive.cpp.obj
+
+bcd_win32_hive.i: bcd_win32_hive.cpp.i
+.PHONY : bcd_win32_hive.i
+
+# target to preprocess a source file
+bcd_win32_hive.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BCDScribe.dir/build.make CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.i
+.PHONY : bcd_win32_hive.cpp.i
+
+bcd_win32_hive.s: bcd_win32_hive.cpp.s
+.PHONY : bcd_win32_hive.s
+
+# target to generate assembly for a file
+bcd_win32_hive.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BCDScribe.dir/build.make CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.s
+.PHONY : bcd_win32_hive.cpp.s
+
 bcddevice.obj: bcddevice.cpp.obj
 .PHONY : bcddevice.obj
 
@@ -405,6 +429,9 @@ help:
 	@echo "... BCDScribe_autogen/mocs_compilation.obj"
 	@echo "... BCDScribe_autogen/mocs_compilation.i"
 	@echo "... BCDScribe_autogen/mocs_compilation.s"
+	@echo "... bcd_win32_hive.obj"
+	@echo "... bcd_win32_hive.i"
+	@echo "... bcd_win32_hive.s"
 	@echo "... bcddevice.obj"
 	@echo "... bcddevice.i"
 	@echo "... bcddevice.s"

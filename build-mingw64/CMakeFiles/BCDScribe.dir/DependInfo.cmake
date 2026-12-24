@@ -11,6 +11,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "BCDScribe_autogen/timestamp" "custom" "BCDScribe_autogen/deps"
   "/media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp" "CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj" "gcc" "CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj.d"
   "/media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/mocs_compilation.cpp" "CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.obj" "gcc" "CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.obj.d"
+  "/media/Backup/C_Projects/BCDScribe/bcd_win32_hive.cpp" "CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj" "gcc" "CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj.d"
   "/media/Backup/C_Projects/BCDScribe/bcddevice.cpp" "CMakeFiles/BCDScribe.dir/bcddevice.cpp.obj" "gcc" "CMakeFiles/BCDScribe.dir/bcddevice.cpp.obj.d"
   "/media/Backup/C_Projects/BCDScribe/console.cpp" "CMakeFiles/BCDScribe.dir/console.cpp.obj" "gcc" "CMakeFiles/BCDScribe.dir/console.cpp.obj.d"
   "/media/Backup/C_Projects/BCDScribe/main.cpp" "CMakeFiles/BCDScribe.dir/main.cpp.obj" "gcc" "CMakeFiles/BCDScribe.dir/main.cpp.obj.d"

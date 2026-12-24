@@ -11,6 +11,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj.d"
   "CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.obj"
   "CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.obj.d"
+  "CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj"
+  "CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj.d"
   "CMakeFiles/BCDScribe.dir/bcddevice.cpp.obj"
   "CMakeFiles/BCDScribe.dir/bcddevice.cpp.obj.d"
   "CMakeFiles/BCDScribe.dir/console.cpp.obj"

@@ -124,6 +124,33 @@ if [[ -z "$EXE_PATH" ]]; then
     done
 fi
 
+# Build the MinGW-w64 Windows binary on demand if no prebuilt .exe is present yet
+if [[ -z "$EXE_PATH" && ( -n "${DRY_RUN:-}" ) ]] && (( ! DRY_RUN )) &&
+   command -v x86_64-w64-mingw32-g++ >/dev/null 2>&1; then
+    MINGW_BUILD_DIR="$REPOSITORY_DIR/build-mingw64"
+    mkdir -p "$MINGW_BUILD_DIR" "$REPOSITORY_DIR/dist"
+    if [[ -f "$MINGW_BUILD_DIR/CMakeCache.txt" ]] && grep -q "CMAKE_GENERATOR:INTERNAL=Ninja" "$MINGW_BUILD_DIR/CMakeCache.txt"; then
+        rm -rf "$MINGW_BUILD_DIR" && mkdir -p "$MINGW_BUILD_DIR"
+    fi
+    if command -v x86_64-w64-mingw32-cmake >/dev/null 2>&1; then
+        x86_64-w64-mingw32-cmake -S "$REPOSITORY_DIR" -B "$MINGW_BUILD_DIR" \
+            -G "Unix Makefiles" -DCMAKE_MAKE_PROGRAM=/usr/bin/make -DBUILD_TESTING=OFF
+    else
+        cmake -S "$REPOSITORY_DIR" -B "$MINGW_BUILD_DIR" \
+            -G "Unix Makefiles" -DCMAKE_MAKE_PROGRAM=/usr/bin/make \
+            -DCMAKE_SYSTEM_NAME=Windows \
+            -DCMAKE_C_COMPILER=x86_64-w64-mingw32-gcc \
+            -DCMAKE_CXX_COMPILER=x86_64-w64-mingw32-g++ \
+            -DCMAKE_FIND_ROOT_PATH=/usr/x86_64-w64-mingw32 \
+            -DBUILD_TESTING=OFF
+    fi
+    cmake --build "$MINGW_BUILD_DIR" -j"$(nproc)"
+    if [[ -f "$MINGW_BUILD_DIR/BCDScribe.exe" ]]; then
+        EXE_PATH="$REPOSITORY_DIR/dist/BCDScribe-x86_64.exe"
+        cp -f "$MINGW_BUILD_DIR/BCDScribe.exe" "$EXE_PATH"
+    fi
+fi
+
 if [[ -z "$PKG_PATH" ]]; then
     PKG_PATH="$(ls -t "$REPOSITORY_DIR"/packaging/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
 fi
