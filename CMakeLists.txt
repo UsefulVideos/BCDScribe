@@ -31,7 +31,7 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
-add_executable(BCDScribe
+add_executable(BCDScribe WIN32
     main.cpp
     console.h
     console.cpp
@@ -44,11 +44,26 @@ add_executable(BCDScribe
     resources.qrc
 )
 
-# Link Qt6 and libhivex
-target_link_libraries(BCDScribe PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets hivex)
+target_link_libraries(BCDScribe PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets)
 target_compile_definitions(BCDScribe PRIVATE
     BCDSCRIBE_GITHUB_REPOSITORY="${BCDSCRIBE_GITHUB_REPOSITORY}"
 )
+
+if(UNIX AND NOT APPLE)
+    find_package(PkgConfig QUIET)
+    if(PkgConfig_FOUND)
+        pkg_check_modules(HIVEX QUIET hivex)
+    endif()
+    if(HIVEX_FOUND)
+        target_include_directories(BCDScribe PRIVATE ${HIVEX_INCLUDE_DIRS})
+        target_link_libraries(BCDScribe PRIVATE ${HIVEX_LIBRARIES})
+    else()
+        target_link_libraries(BCDScribe PRIVATE hivex)
+    endif()
+    target_compile_definitions(BCDScribe PRIVATE BCDSCRIBE_HAVE_HIVEX=1)
+elseif(WIN32)
+    target_compile_definitions(BCDScribe PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
+endif()
 
 if(BUILD_TESTING)
     add_executable(BCDScribeDeviceDescriptorTests
@@ -68,12 +83,14 @@ endif()
 install(TARGETS BCDScribe
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
-install(FILES BCDScribe.desktop
-    DESTINATION ${CMAKE_INSTALL_DATADIR}/applications
-)
-install(FILES packaging/BCDScribe.svg
-    DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps
-)
+if(UNIX AND NOT APPLE)
+    install(FILES BCDScribe.desktop
+        DESTINATION ${CMAKE_INSTALL_DATADIR}/applications
+    )
+    install(FILES packaging/BCDScribe.svg
+        DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps
+    )
+endif()
 
 if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND
    CMAKE_SYSTEM_PROCESSOR MATCHES "^(x86_64|amd64|AMD64)$")
@@ -88,7 +105,7 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND
     add_dependencies(build_appimage BCDScribe)
 endif()
 
-if(GIT_FOUND)
+if(GIT_FOUND AND UNIX AND NOT APPLE)
     add_custom_target(git_update ALL
         COMMAND ${CMAKE_COMMAND} -E env
             BCDSCRIBE_REPOSITORY_DIR=${CMAKE_CURRENT_SOURCE_DIR}
