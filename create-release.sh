@@ -3,7 +3,7 @@ set -euo pipefail
 
 REPOSITORY_DIR="${BCDSCRIBE_REPOSITORY_DIR:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)}"
 APPIMAGE_PATH="${BCDSCRIBE_APPIMAGE_PATH:-$REPOSITORY_DIR/dist/BCDScribe-x86_64.AppImage}"
-PKGBUILD_PATH="${BCDSCRIBE_PKGBUILD_PATH:-$REPOSITORY_DIR/packaging/PKGBUILD}"
+PKG_PATH="${BCDSCRIBE_PKG_PATH:-}"
 DRY_RUN=0
 
 for argument in "$@"; do
@@ -114,8 +114,12 @@ if [[ ! -f "$APPIMAGE_PATH" ]]; then
     exit 0
 fi
 
+if [[ -z "$PKG_PATH" ]]; then
+    PKG_PATH="$(ls -t "$REPOSITORY_DIR"/packaging/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
+fi
+
 ASSETS=("$APPIMAGE_PATH")
-[[ -f "$PKGBUILD_PATH" ]] && ASSETS+=("$PKGBUILD_PATH")
+[[ -n "$PKG_PATH" && -f "$PKG_PATH" ]] && ASSETS+=("$PKG_PATH")
 
 if (( DRY_RUN )); then
     printf 'Would create %s from commit %s and upload %s\n' "$NEXT_TAG" "$HEAD_COMMIT" "${ASSETS[*]}"
