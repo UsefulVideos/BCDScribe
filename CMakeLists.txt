@@ -24,6 +24,8 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
+option(BCDSCRIBE_USE_QT5 "Build against Qt5 (e.g. Qt 5.6 LTS for legacy Windows XP targets)" OFF)
+
 # Detect MinGW cross-compilation (including Martchus / ownstuff toolchain files)
 set(BCDSCRIBE_IS_MINGW FALSE)
 if(MINGW OR CMAKE_SYSTEM_NAME STREQUAL "Windows" OR CMAKE_C_COMPILER MATCHES "mingw32")
@@ -45,8 +47,14 @@ if(BCDSCRIBE_IS_MINGW)
     endif()
 endif()
 
-# Find Qt6 components
-find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets)
+# Find Qt components
+if(BCDSCRIBE_USE_QT5)
+    find_package(Qt5 REQUIRED COMPONENTS Core Gui Widgets)
+    set(BCDSCRIBE_QT_PREFIX Qt5)
+else()
+    find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets)
+    set(BCDSCRIBE_QT_PREFIX Qt6)
+endif()
 
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
@@ -65,7 +73,11 @@ add_executable(BCDScribe WIN32
     resources.qrc
 )
 
-target_link_libraries(BCDScribe PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets)
+target_link_libraries(BCDScribe PRIVATE
+    ${BCDSCRIBE_QT_PREFIX}::Core
+    ${BCDSCRIBE_QT_PREFIX}::Gui
+    ${BCDSCRIBE_QT_PREFIX}::Widgets
+)
 target_compile_definitions(BCDScribe PRIVATE
     BCDSCRIBE_GITHUB_REPOSITORY="${BCDSCRIBE_GITHUB_REPOSITORY}"
 )
@@ -76,6 +88,10 @@ if(BCDSCRIBE_IS_MINGW)
         bcd_win32_hive.cpp
     )
     target_compile_definitions(BCDScribe PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
+    if(BCDSCRIBE_USE_QT5)
+        target_compile_definitions(BCDScribe PRIVATE _WIN32_WINNT=0x0501 WINVER=0x0501)
+        target_link_options(BCDScribe PRIVATE -Wl,--subsystem,windows:5.01)
+    endif()
     if(MINGW)
         # Prefer static libgcc/libstdc++ when cross-compiling so Windows/Wine runs without extra runtime DLLs
         target_link_options(BCDScribe PRIVATE -static-libgcc -static-libstdc++)
@@ -98,6 +114,9 @@ elseif(WIN32)
         bcd_win32_hive.cpp
     )
     target_compile_definitions(BCDScribe PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
+    if(BCDSCRIBE_USE_QT5)
+        target_compile_definitions(BCDScribe PRIVATE _WIN32_WINNT=0x0501 WINVER=0x0501)
+    endif()
 endif()
 
 if(BUILD_TESTING AND NOT (CMAKE_CROSSCOMPILING AND BCDSCRIBE_IS_MINGW))
@@ -109,7 +128,7 @@ if(BUILD_TESTING AND NOT (CMAKE_CROSSCOMPILING AND BCDSCRIBE_IS_MINGW))
     target_include_directories(BCDScribeDeviceDescriptorTests PRIVATE
         ${CMAKE_CURRENT_SOURCE_DIR}
     )
-    target_link_libraries(BCDScribeDeviceDescriptorTests PRIVATE Qt6::Core)
+    target_link_libraries(BCDScribeDeviceDescriptorTests PRIVATE ${BCDSCRIBE_QT_PREFIX}::Core)
     add_test(NAME BCDScribeDeviceDescriptorTests COMMAND BCDScribeDeviceDescriptorTests)
     add_test(NAME BCDScribeConsoleHelp COMMAND BCDScribe --help)
     add_test(NAME BCDScribeConsoleVersion COMMAND BCDScribe --version)

@@ -3,6 +3,7 @@
 
 /media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/timestamp
  /media/Backup/C_Projects/BCDScribe/CMakeLists.txt
+ /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.cpp
  /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.h
  /media/Backup/C_Projects/BCDScribe/bcddevice.cpp
  /media/Backup/C_Projects/BCDScribe/bcddevice.h

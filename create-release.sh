@@ -4,6 +4,7 @@ set -euo pipefail
 REPOSITORY_DIR="${BCDSCRIBE_REPOSITORY_DIR:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)}"
 APPIMAGE_PATH="${BCDSCRIBE_APPIMAGE_PATH:-$REPOSITORY_DIR/dist/BCDScribe-x86_64.AppImage}"
 EXE_PATH="${BCDSCRIBE_EXE_PATH:-}"
+WIN_ZIP_PATH="${BCDSCRIBE_WIN_ZIP_PATH:-$REPOSITORY_DIR/dist/BCDScribe-x86_64-windows.zip}"
 PKG_PATH="${BCDSCRIBE_PKG_PATH:-}"
 DRY_RUN=0
 
@@ -125,7 +126,7 @@ if [[ -z "$EXE_PATH" ]]; then
 fi
 
 # Build the MinGW-w64 Windows binary on demand if no prebuilt .exe is present yet
-if [[ -z "$EXE_PATH" && ( -n "${DRY_RUN:-}" ) ]] && (( ! DRY_RUN )) &&
+if [[ -z "$EXE_PATH" ]] && (( ! DRY_RUN )) &&
    command -v x86_64-w64-mingw32-g++ >/dev/null 2>&1; then
     MINGW_BUILD_DIR="$REPOSITORY_DIR/build-mingw64"
     mkdir -p "$MINGW_BUILD_DIR" "$REPOSITORY_DIR/dist"
@@ -151,13 +152,72 @@ if [[ -z "$EXE_PATH" && ( -n "${DRY_RUN:-}" ) ]] && (( ! DRY_RUN )) &&
     fi
 fi
 
+# Bundle MinGW-w64 runtime DLLs and Qt6 qwindows plugin into a standalone Windows zip
+PACKAGED_WIN_ASSET=""
+if [[ -n "$EXE_PATH" && -f "$EXE_PATH" ]] && command -v zip >/dev/null 2>&1; then
+    SYSROOT="/usr/x86_64-w64-mingw32"
+    STAGE_DIR="$(mktemp -d "${TMPDIR:-/tmp}/bcdscribe-win64.XXXXXX")"
+    trap 'rm -rf "$STAGE_DIR"' EXIT
+    mkdir -p "$STAGE_DIR/platforms"
+    cp -f "$EXE_PATH" "$STAGE_DIR/BCDScribe.exe"
+
+    SEARCH_DIRS=(
+        "$SYSROOT/bin"
+        "$SYSROOT/lib/qt6/bin"
+    )
+    OBJDUMP="x86_64-w64-mingw32-objdump"
+    if command -v "$OBJDUMP" >/dev/null 2>&1; then
+        copy_deps() {
+            local file="$1"
+            local seen_var="$2"
+            local dll found dir
+            while IFS= read -r dll; do
+                [[ -n "$dll" ]] || continue
+                case "${!seen_var}" in
+                    *"|${dll,,}|"*) continue ;;
+                esac
+                eval "${seen_var}=\"\${${seen_var}}${dll,,}|\""
+                found=""
+                for dir in "${SEARCH_DIRS[@]}"; do
+                    if [[ -f "$dir/$dll" ]]; then
+                        found="$dir/$dll"
+                        break
+                    fi
+                done
+                if [[ -n "$found" ]]; then
+                    cp -f "$found" "$STAGE_DIR/"
+                    copy_deps "$found" "$seen_var"
+                fi
+            done < <("$OBJDUMP" -p "$file" 2>/dev/null | awk '/DLL Name:/{print $3}')
+        }
+        SEEN_DLLS="|"
+        copy_deps "$STAGE_DIR/BCDScribe.exe" SEEN_DLLS
+        QWINDOWS_SRC="$SYSROOT/lib/qt6/plugins/platforms/qwindows.dll"
+        if [[ -f "$QWINDOWS_SRC" ]]; then
+            cp -f "$QWINDOWS_SRC" "$STAGE_DIR/platforms/"
+            copy_deps "$QWINDOWS_SRC" SEEN_DLLS
+        fi
+    fi
+
+    if (( ! DRY_RUN )); then
+        mkdir -p "$(dirname -- "$WIN_ZIP_PATH")"
+        rm -f "$WIN_ZIP_PATH"
+        (cd "$STAGE_DIR" && zip -qr "$WIN_ZIP_PATH" .)
+        PACKAGED_WIN_ASSET="$WIN_ZIP_PATH"
+    fi
+fi
+
 if [[ -z "$PKG_PATH" ]]; then
     PKG_PATH="$(ls -t "$REPOSITORY_DIR"/packaging/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
 fi
 
 ASSETS=()
 [[ -f "$APPIMAGE_PATH" ]] && ASSETS+=("$APPIMAGE_PATH")
-[[ -n "$EXE_PATH" && -f "$EXE_PATH" ]] && ASSETS+=("$EXE_PATH")
+if [[ -n "$PACKAGED_WIN_ASSET" && -f "$PACKAGED_WIN_ASSET" ]]; then
+    ASSETS+=("$PACKAGED_WIN_ASSET")
+elif [[ -n "$EXE_PATH" && -f "$EXE_PATH" ]]; then
+    ASSETS+=("$EXE_PATH")
+fi
 [[ -n "$PKG_PATH" && -f "$PKG_PATH" ]] && ASSETS+=("$PKG_PATH")
 
 if (( ${#ASSETS[@]} == 0 )); then
@@ -167,7 +227,8 @@ if (( ${#ASSETS[@]} == 0 )); then
 fi
 
 if (( DRY_RUN )); then
-    printf 'Would create %s from commit %s and upload %s\n' "$NEXT_TAG" "$HEAD_COMMIT" "${ASSETS[*]}"
+    printf 'Would create %s from commit %s and upload %s (plus bundled Windows zip at %s if zip is available)\n' \
+        "$NEXT_TAG" "$HEAD_COMMIT" "${ASSETS[*]}" "$WIN_ZIP_PATH"
     exit 0
 fi
 
