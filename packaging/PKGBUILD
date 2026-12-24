@@ -1,0 +1,41 @@
+# Maintainer: UsefulVideos
+pkgname=bcdscribe-git
+pkgver=0.1.32.r0.g0000000
+pkgrel=1
+pkgdesc="Windows BCD store and VHD editor for Linux"
+arch=('x86_64')
+url="https://github.com"
+license=('GPL-3.0-or-later')
+depends=('qt6-base' 'qt6-wayland' 'hivex' 'xcb-util-cursor' 'polkit')
+makedepends=('cmake' 'ninja' 'git')
+provides=('bcdscribe')
+conflicts=('bcdscribe')
+source=("BCDScribe::git+file:///media/Backup/C_Projects/BCDScribe")
+sha256sums=('SKIP')
+
+pkgver() {
+    cd "$srcdir/BCDScribe"
+    git describe --long --tags --abbrev=7 2>/dev/null | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g' ||
+    printf "r%s.%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
+}
+
+build() {
+    cmake -B build -S "$srcdir/BCDScribe" -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DBUILD_TESTING=OFF
+    cmake --build build --target BCDScribe
+}
+
+package() {
+    DESTDIR="$pkgdir" cmake --install build
+
+    install -Dm755 /dev/stdin "$pkgdir/usr/bin/bcdscribe" << 'WRAPPER'
+#!/usr/bin/env bash
+exec pkexec env QT_QPA_PLATFORM=xcb DISPLAY="$DISPLAY" XAUTHORITY="$XAUTHORITY" /usr/bin/BCDScribe "$@"
+WRAPPER
+
+    if [[ -f "$pkgdir/usr/share/applications/BCDScribe.desktop" ]]; then
+        sed -i 's|^Exec=.*|Exec=/usr/bin/bcdscribe %U|' "$pkgdir/usr/share/applications/BCDScribe.desktop"
+    fi
+}
