@@ -1,0 +1,3826 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/bin/"
+    searched_directories:
+      - "/home/aam-linux/.local/bin/uname"
+      - "/opt/rocm/bin/uname"
+      - "/home/aam-linux/.cargo/bin/uname"
+      - "/usr/local/sbin/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:215 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The target system is: Windows -  - 
+      The host system is: Linux - 7.4.0-1-cachyos-bore - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompiler.cmake:115 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:71 (_cmake_find_compiler_path)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-g++"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-g++"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-g++"
+      - "/home/aam-linux/.local/bin/x86_64-w64-mingw32-g++"
+      - "/opt/rocm/bin/x86_64-w64-mingw32-g++"
+      - "/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-g++"
+      - "/usr/local/sbin/x86_64-w64-mingw32-g++"
+      - "/usr/local/bin/x86_64-w64-mingw32-g++"
+    found: "/usr/bin/x86_64-w64-mingw32-g++"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/x86_64-w64-mingw32-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
+      
+      The CXX compiler identification is GNU, found in:
+        /media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/4.5.2/CompilerIdCXX/a.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-ar"
+      - "ar"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-ar"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-ar"
+    found: "/usr/bin/x86_64-w64-mingw32-ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-ranlib"
+      - "ranlib"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-ranlib"
+    found: "/usr/bin/x86_64-w64-mingw32-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-strip"
+      - "strip"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-strip"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-strip"
+    found: "/usr/bin/x86_64-w64-mingw32-strip"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-ld"
+      - "ld"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-ld"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-ld"
+    found: "/usr/bin/x86_64-w64-mingw32-ld"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-nm"
+      - "nm"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-nm"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-nm"
+    found: "/usr/bin/x86_64-w64-mingw32-nm"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-objdump"
+      - "objdump"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-objdump"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-objdump"
+    found: "/usr/bin/x86_64-w64-mingw32-objdump"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-objcopy"
+      - "objcopy"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-objcopy"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-objcopy"
+    found: "/usr/bin/x86_64-w64-mingw32-objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-readelf"
+      - "readelf"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-readelf"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-readelf"
+    found: "/usr/bin/x86_64-w64-mingw32-readelf"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-dlltool"
+      - "dlltool"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-dlltool"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-dlltool"
+    found: "/usr/bin/x86_64-w64-mingw32-dlltool"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-addr2line"
+      - "addr2line"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-addr2line"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-addr2line"
+    found: "/usr/bin/x86_64-w64-mingw32-addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-tapi"
+      - "tapi"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-tapi"
+      - "/usr/bin/x86_64-w64-mingw32-tapi"
+      - "/home/aam-linux/.local/bin/x86_64-w64-mingw32-tapi"
+      - "/opt/rocm/bin/x86_64-w64-mingw32-tapi"
+      - "/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/local/sbin/x86_64-w64-mingw32-tapi"
+      - "/usr/local/bin/x86_64-w64-mingw32-tapi"
+      - "/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/lib/jvm/default/bin/x86_64-w64-mingw32-tapi"
+      - "/usr/bin/site_perl/x86_64-w64-mingw32-tapi"
+      - "/usr/bin/vendor_perl/x86_64-w64-mingw32-tapi"
+      - "/usr/bin/core_perl/x86_64-w64-mingw32-tapi"
+      - "/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-tapi"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-tapi"
+      - "/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-tapi"
+      - "/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-tapi"
+      - "/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-tapi"
+      - "/usr/x86_64-w64-mingw32/usr/bin/tapi"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/tapi"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/tapi"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/tapi"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/tapi"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/tapi"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/tapi"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/tapi"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/tapi"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/tapi"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/tapi"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/tapi"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/tapi"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/tapi"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/tapi"
+      - "/usr/bin/tapi"
+      - "/home/aam-linux/.local/bin/tapi"
+      - "/opt/rocm/bin/tapi"
+      - "/home/aam-linux/.cargo/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/var/lib/flatpak/exports/bin/tapi"
+      - "/usr/lib/jvm/default/bin/tapi"
+      - "/usr/bin/site_perl/tapi"
+      - "/usr/bin/vendor_perl/tapi"
+      - "/usr/bin/core_perl/tapi"
+      - "/home/aam-linux/.local/share/pnpm/bin/tapi"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
+      - "/usr/share/code/bin/copilot-shim/tapi"
+      - "/home/linuxbrew/.linuxbrew/bin/tapi"
+      - "/home/linuxbrew/.linuxbrew/sbin/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-gcc-ar-16.2"
+      - "x86_64-w64-mingw32-gcc-ar-16"
+      - "x86_64-w64-mingw32-gcc-ar16"
+      - "x86_64-w64-mingw32-gcc-ar"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-gcc-ar16"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-gcc-ar"
+      - "/usr/bin/x86_64-w64-mingw32-gcc-ar-16.2"
+      - "/usr/bin/x86_64-w64-mingw32-gcc-ar-16"
+      - "/usr/bin/x86_64-w64-mingw32-gcc-ar16"
+    found: "/usr/bin/x86_64-w64-mingw32-gcc-ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "x86_64-w64-mingw32-gcc-ranlib-16"
+      - "x86_64-w64-mingw32-gcc-ranlib16"
+      - "x86_64-w64-mingw32-gcc-ranlib"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-gcc-ranlib16"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-gcc-ranlib"
+      - "/usr/bin/x86_64-w64-mingw32-gcc-ranlib-16.2"
+      - "/usr/bin/x86_64-w64-mingw32-gcc-ranlib-16"
+      - "/usr/bin/x86_64-w64-mingw32-gcc-ranlib16"
+    found: "/usr/bin/x86_64-w64-mingw32-gcc-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "/usr/share/cmake/Modules/Platform/Windows-GNU.cmake:167 (enable_language)"
+      - "/usr/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake:2 (__windows_compiler_gnu)"
+      - "/usr/share/cmake/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "x86_64-w64-mingw32-windres"
+      - "windres"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/"
+      - "/usr/x86_64-w64-mingw32/bin/"
+      - "/usr/x86_64-w64-mingw32/sbin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/sbin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/usr/local/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/bin/x86_64-w64-mingw32-windres"
+      - "/usr/x86_64-w64-mingw32/sbin/x86_64-w64-mingw32-windres"
+      - "/home/aam-linux/.local/bin/x86_64-w64-mingw32-windres"
+      - "/opt/rocm/bin/x86_64-w64-mingw32-windres"
+      - "/home/aam-linux/.cargo/bin/x86_64-w64-mingw32-windres"
+      - "/usr/local/sbin/x86_64-w64-mingw32-windres"
+      - "/usr/local/bin/x86_64-w64-mingw32-windres"
+    found: "/usr/bin/x86_64-w64-mingw32-windres"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qdvOjA"
+      binary: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qdvOjA"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qdvOjA'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8a50e/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_8a50e.dir/build.make CMakeFiles/cmTC_8a50e.dir/build
+        make[1]: Entering directory '/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qdvOjA'
+        Building CXX object CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj
+        /usr/bin/x86_64-w64-mingw32-g++   -v -o CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/x86_64-w64-mingw32-g++
+        Target: x86_64-w64-mingw32
+        Configured with: /build/mingw-w64-gcc/src/gcc/configure --prefix=/usr --libexecdir=/usr/lib --target=x86_64-w64-mingw32 --with-bugurl=https://bugs.archlinux.org/ --enable-languages=c,c++,fortran,lto,objc,obj-c++ --enable-shared --enable-static --enable-threads=posix --enable-fully-dynamic-string --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts=yes --with-system-zlib --enable-cloog-backend=isl --enable-lto --enable-libgomp --disable-multilib --enable-checking=release --disable-sjlj-exceptions --with-dwarf2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.1 20260810 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8a50e.dir/'
+         /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/cc1plus -quiet -v -D_REENTRANT /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_8a50e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccPLqxN7.s
+        GNU C++20 (GCC) version 16.2.1 20260810 (x86_64-w64-mingw32)
+        	compiled by GNU C version 16.2.1 20260810, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/sys-include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1
+         /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32
+         /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1/backward
+         /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include
+         /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include-fixed
+         /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include
+        End of search list.
+        Compiler executable checksum: 474d3def889161c43b2757de64e4bc06
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8a50e.dir/'
+         /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/as -v -o CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj /tmp/ccPLqxN7.s
+        GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726
+        COMPILER_PATH=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_8a50e.exe
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8a50e.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/x86_64-w64-mingw32-g++
+        COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/lto-wrapper
+        Target: x86_64-w64-mingw32
+        Configured with: /build/mingw-w64-gcc/src/gcc/configure --prefix=/usr --libexecdir=/usr/lib --target=x86_64-w64-mingw32 --with-bugurl=https://bugs.archlinux.org/ --enable-languages=c,c++,fortran,lto,objc,obj-c++ --enable-shared --enable-static --enable-threads=posix --enable-fully-dynamic-string --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts=yes --with-system-zlib --enable-cloog-backend=isl --enable-lto --enable-libgomp --disable-multilib --enable-checking=release --disable-sjlj-exceptions --with-dwarf2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.1 20260810 (GCC) 
+        COMPILER_PATH=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8a50e.exe' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8a50e.'
+         /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/collect2 -plugin /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccoCmU6s.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_8a50e.exe /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtbegin.o -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1 -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib -v --whole-archive CMakeFiles/cmTC_8a50e.dir/objects.a --no-whole-archive --out-implib libcmTC_8a50e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtend.o
+        collect2 version 16.2.1 20260810
+        /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/ld -plugin /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccoCmU6s.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_8a50e.exe /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtbegin.o -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1 -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib -v --whole-archive CMakeFiles/cmTC_8a50e.dir/objects.a --no-whole-archive --out-implib libcmTC_8a50e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtend.o
+        GNU ld (GNU Binutils) 2.47.20260726
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8a50e.exe' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8a50e.'
+        /usr/bin/cmake -E rm -f CMakeFiles/cmTC_8a50e.dir/objects.a
+        /usr/bin/x86_64-w64-mingw32-ar qc CMakeFiles/cmTC_8a50e.dir/objects.a @CMakeFiles/cmTC_8a50e.dir/objects1.rsp
+        /usr/bin/x86_64-w64-mingw32-g++  -v -Wl,-v -Wl,--whole-archive CMakeFiles/cmTC_8a50e.dir/objects.a -Wl,--no-whole-archive -o cmTC_8a50e.exe -Wl,--out-implib,libcmTC_8a50e.dll.a -Wl,--major-image-version,0,--minor-image-version,0
+        make[1]: Leaving directory '/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qdvOjA'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1]
+          add: [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32]
+          add: [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1/backward]
+          add: [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include]
+          add: [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include-fixed]
+          add: [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1] ==> [/usr/x86_64-w64-mingw32/include/c++/16.2.1]
+        collapse include dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32] ==> [/usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32]
+        collapse include dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1/backward] ==> [/usr/x86_64-w64-mingw32/include/c++/16.2.1/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include] ==> [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include]
+        collapse include dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include-fixed] ==> [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include-fixed]
+        collapse include dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include] ==> [/usr/x86_64-w64-mingw32/include]
+        implicit include dirs: [/usr/x86_64-w64-mingw32/include/c++/16.2.1;/usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32;/usr/x86_64-w64-mingw32/include/c++/16.2.1/backward;/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include;/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include-fixed;/usr/x86_64-w64-mingw32/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: '/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qdvOjA']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_8a50e/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_8a50e.dir/build.make CMakeFiles/cmTC_8a50e.dir/build]
+        ignore line: [make[1]: Entering directory '/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qdvOjA']
+        ignore line: [Building CXX object CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [/usr/bin/x86_64-w64-mingw32-g++   -v -o CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/x86_64-w64-mingw32-g++]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: /build/mingw-w64-gcc/src/gcc/configure --prefix=/usr --libexecdir=/usr/lib --target=x86_64-w64-mingw32 --with-bugurl=https://bugs.archlinux.org/ --enable-languages=c c++ fortran lto objc obj-c++ --enable-shared --enable-static --enable-threads=posix --enable-fully-dynamic-string --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts=yes --with-system-zlib --enable-cloog-backend=isl --enable-lto --enable-libgomp --disable-multilib --enable-checking=release --disable-sjlj-exceptions --with-dwarf2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.1 20260810 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8a50e.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/cc1plus -quiet -v -D_REENTRANT /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_8a50e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccPLqxN7.s]
+        ignore line: [GNU C++20 (GCC) version 16.2.1 20260810 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 16.2.1 20260810  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/sys-include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1]
+        ignore line: [ /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32]
+        ignore line: [ /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include/c++/16.2.1/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include]
+        ignore line: [ /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include-fixed]
+        ignore line: [ /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 474d3def889161c43b2757de64e4bc06]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8a50e.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/as -v -o CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj /tmp/ccPLqxN7.s]
+        ignore line: [GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_8a50e.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_8a50e.exe]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8a50e.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/x86_64-w64-mingw32-g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/lto-wrapper]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: /build/mingw-w64-gcc/src/gcc/configure --prefix=/usr --libexecdir=/usr/lib --target=x86_64-w64-mingw32 --with-bugurl=https://bugs.archlinux.org/ --enable-languages=c c++ fortran lto objc obj-c++ --enable-shared --enable-static --enable-threads=posix --enable-fully-dynamic-string --enable-libstdcxx-time=yes --enable-libstdcxx-filesystem-ts=yes --with-system-zlib --enable-cloog-backend=isl --enable-lto --enable-libgomp --disable-multilib --enable-checking=release --disable-sjlj-exceptions --with-dwarf2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.1 20260810 (GCC) ]
+        ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/:/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8a50e.exe' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_8a50e.']
+        link line: [ /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/collect2 -plugin /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccoCmU6s.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_8a50e.exe /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtbegin.o -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1 -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib -v --whole-archive CMakeFiles/cmTC_8a50e.dir/objects.a --no-whole-archive --out-implib libcmTC_8a50e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtend.o]
+          arg [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/collect2] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/liblto_plugin.so] ==> skip value of -plugin
+          arg [-plugin-opt=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccoCmU6s.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-ladvapi32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lshell32] ==> ignore
+          arg [-plugin-opt=-pass-through=-luser32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-m] ==> ignore
+          arg [i386pep] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_8a50e.exe] ==> skip value of -o
+          arg [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
+          arg [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtbegin.o] ==> obj [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtbegin.o]
+          arg [-L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1] ==> dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1]
+          arg [-L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib] ==> dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib] ==> dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib]
+          arg [-v] ==> ignore
+          arg [--whole-archive] ==> ignore
+          arg [CMakeFiles/cmTC_8a50e.dir/objects.a] ==> ignore
+          arg [--no-whole-archive] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_8a50e.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtend.o] ==> obj [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtend.o]
+        ignore line: [collect2 version 16.2.1 20260810]
+        link line: [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/ld -plugin /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccoCmU6s.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_8a50e.exe /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtbegin.o -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1 -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib -v --whole-archive CMakeFiles/cmTC_8a50e.dir/objects.a --no-whole-archive --out-implib libcmTC_8a50e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtend.o] ==> linker [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/ld]
+        link line: [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/ld -plugin /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccoCmU6s.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_8a50e.exe /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtbegin.o -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1 -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib -v --whole-archive CMakeFiles/cmTC_8a50e.dir/objects.a --no-whole-archive --out-implib libcmTC_8a50e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtend.o] ==> linker architecture flags [-m;i386pep]
+        ignore line: [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/ld -plugin /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccoCmU6s.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_8a50e.exe /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtbegin.o -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1 -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib -L/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib -v --whole-archive CMakeFiles/cmTC_8a50e.dir/objects.a --no-whole-archive --out-implib libcmTC_8a50e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtend.o]
+        linker tool for 'CXX': /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/ld -m;i386pep
+        remove lib [msvcrt]
+        remove lib [msvcrt]
+        collapse obj [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> [/usr/x86_64-w64-mingw32/lib/crt2.o]
+        collapse library dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1] ==> [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1]
+        collapse library dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib/../lib] ==> [/usr/x86_64-w64-mingw32/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/lib] ==> [/usr/x86_64-w64-mingw32/lib]
+        implicit libs: [stdc++;mingw32;gcc_s;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc_s;gcc;mingwex;kernel32]
+        implicit objs: [/usr/x86_64-w64-mingw32/lib/crt2.o;/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtbegin.o;/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/crtend.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-w64-mingw32/16.2.1;/usr/x86_64-w64-mingw32/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/../../../../x86_64-w64-mingw32/bin/ld" "-v"
+      GNU ld (GNU Binutils) 2.47.20260726
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindGit.cmake:111 (find_program)"
+      - "CMakeLists.txt:6 (find_package)"
+    mode: "program"
+    variable: "GIT_EXECUTABLE"
+    description: "Git command line client"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/"
+      - "/usr/x86_64-w64-mingw32/bin/"
+      - "/usr/x86_64-w64-mingw32/sbin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/git"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/git"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/git"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/git"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/git"
+      - "/usr/x86_64-w64-mingw32/usr/bin/git"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/git"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/git"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/git"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/git"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/git"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/git"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/git"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/git"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/git"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/git"
+      - "/usr/x86_64-w64-mingw32/usr/bin/git"
+      - "/usr/x86_64-w64-mingw32/usr/sbin/git"
+      - "/usr/x86_64-w64-mingw32/usr/git"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/git"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/git"
+      - "/usr/x86_64-w64-mingw32/usr/local/git"
+      - "/usr/x86_64-w64-mingw32/bin/git"
+      - "/usr/x86_64-w64-mingw32/sbin/git"
+      - "/home/aam-linux/.local/bin/git"
+      - "/opt/rocm/bin/git"
+      - "/home/aam-linux/.cargo/bin/git"
+      - "/usr/local/sbin/git"
+      - "/usr/local/bin/git"
+    found: "/usr/bin/git"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "CMakeLists.txt:7 (find_program)"
+    mode: "program"
+    variable: "GH_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gh"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/"
+      - "/usr/x86_64-w64-mingw32/bin/"
+      - "/usr/x86_64-w64-mingw32/sbin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/gh"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/gh"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/gh"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/gh"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/gh"
+      - "/usr/x86_64-w64-mingw32/usr/bin/gh"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/gh"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/gh"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/gh"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/gh"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/gh"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/gh"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gh"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/gh"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/gh"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/gh"
+      - "/usr/x86_64-w64-mingw32/usr/bin/gh"
+      - "/usr/x86_64-w64-mingw32/usr/sbin/gh"
+      - "/usr/x86_64-w64-mingw32/usr/gh"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/gh"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/gh"
+      - "/usr/x86_64-w64-mingw32/usr/local/gh"
+      - "/usr/x86_64-w64-mingw32/bin/gh"
+      - "/usr/x86_64-w64-mingw32/sbin/gh"
+      - "/home/aam-linux/.local/bin/gh"
+      - "/opt/rocm/bin/gh"
+      - "/home/aam-linux/.cargo/bin/gh"
+      - "/usr/local/sbin/gh"
+      - "/usr/local/bin/gh"
+    found: "/usr/bin/gh"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:243 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Dependencies.cmake:22 (_qt_internal_find_host_info_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:154 (include)"
+      - "CMakeLists.txt:49 (find_package)"
+    name: "Qt6HostInfo"
+    configs:
+      -
+        filename: "Qt6HostInfo.cps"
+        kind: "cps"
+      -
+        filename: "qt6hostinfo.cps"
+        kind: "cps"
+      -
+        filename: "Qt6HostInfoConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6hostinfo-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6HostInfo"
+      search_paths:
+        - "/usr"
+        - "/usr/lib/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "NEVER"
+    candidates:
+      -
+        path: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/pkgRedirects/Qt6HostInfoConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/pkgRedirects/qt6hostinfo-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/pkgRedirects/lib/cps/Qt6HostInfo.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/pkgRedirects/lib/cps/qt6hostinfo.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/pkgRedirects/share/cps/Qt6HostInfo.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/pkgRedirects/share/cps/qt6hostinfo.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/Qt6HostInfoConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/qt6hostinfo-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib/cps/Qt6HostInfo.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/lib/cps/qt6hostinfo.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/share/cps/Qt6HostInfo.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/share/cps/qt6hostinfo.cps"
+        mode: "cps"
+        reason: "no_exist"
+    found:
+      path: "/usr/lib/cmake/Qt6HostInfo/Qt6HostInfoConfig.cmake"
+      mode: "config"
+      version: "6.12.1"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
+      - "/usr/share/cmake/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "/usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Dependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:154 (include)"
+      - "CMakeLists.txt:49 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qL1ZQE"
+      binary: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qL1ZQE"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6;/usr/x86_64-w64-mingw32/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;/usr/x86_64-w64-mingw32/lib/cmake/Qt6/3rdparty/kwin"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qL1ZQE'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5a983/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_5a983.dir/build.make CMakeFiles/cmTC_5a983.dir/build
+        make[1]: Entering directory '/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qL1ZQE'
+        Building CXX object CMakeFiles/cmTC_5a983.dir/src.cxx.obj
+        /usr/bin/x86_64-w64-mingw32-g++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++17 -o CMakeFiles/cmTC_5a983.dir/src.cxx.obj -c /media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qL1ZQE/src.cxx
+        Linking CXX executable cmTC_5a983.exe
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5a983.dir/link.txt --verbose=1
+        /usr/bin/cmake -E rm -f CMakeFiles/cmTC_5a983.dir/objects.a
+        /usr/bin/x86_64-w64-mingw32-ar qc CMakeFiles/cmTC_5a983.dir/objects.a @CMakeFiles/cmTC_5a983.dir/objects1.rsp
+        /usr/bin/x86_64-w64-mingw32-g++ -Wl,--whole-archive CMakeFiles/cmTC_5a983.dir/objects.a -Wl,--no-whole-archive -o cmTC_5a983.exe -Wl,--out-implib,libcmTC_5a983.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_5a983.dir/linkLibs.rsp
+        make[1]: Leaving directory '/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-qL1ZQE'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/FindWrapAtomic.cmake:36 (check_cxx_source_compiles)"
+      - "/usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake:37 (_qt_internal_find_third_party_dependencies)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6CoreConfig.cmake:44 (include)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    checks:
+      - "Performing Test HAVE_STDATOMIC"
+    directories:
+      source: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-68pzEl"
+      binary: "/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-68pzEl"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6;/usr/x86_64-w64-mingw32/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;/usr/x86_64-w64-mingw32/lib/cmake/Qt6/3rdparty/kwin"
+    buildResult:
+      variable: "HAVE_STDATOMIC"
+      cached: true
+      stdout: |
+        Change Dir: '/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-68pzEl'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_15e8c/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_15e8c.dir/build.make CMakeFiles/cmTC_15e8c.dir/build
+        make[1]: Entering directory '/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-68pzEl'
+        Building CXX object CMakeFiles/cmTC_15e8c.dir/src.cxx.obj
+        /usr/bin/x86_64-w64-mingw32-g++ -DHAVE_STDATOMIC  -std=gnu++17 -o CMakeFiles/cmTC_15e8c.dir/src.cxx.obj -c /media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-68pzEl/src.cxx
+        Linking CXX executable cmTC_15e8c.exe
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_15e8c.dir/link.txt --verbose=1
+        /usr/bin/cmake -E rm -f CMakeFiles/cmTC_15e8c.dir/objects.a
+        /usr/bin/x86_64-w64-mingw32-ar qc CMakeFiles/cmTC_15e8c.dir/objects.a @CMakeFiles/cmTC_15e8c.dir/objects1.rsp
+        /usr/bin/x86_64-w64-mingw32-g++ -Wl,--whole-archive CMakeFiles/cmTC_15e8c.dir/objects.a -Wl,--no-whole-archive -o cmTC_15e8c.exe -Wl,--out-implib,libcmTC_15e8c.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/cmTC_15e8c.dir/linkLibs.rsp
+        make[1]: Leaving directory '/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/CMakeScratch/TryCompile-68pzEl'
+        
+      exitCode: 0
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:100 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake:44 (_qt_internal_find_tool_dependencies)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6CoreConfig.cmake:44 (include)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    name: "Qt6CoreTools"
+    configs:
+      -
+        filename: "Qt6CoreTools.cps"
+        kind: "cps"
+      -
+        filename: "qt6coretools.cps"
+        kind: "cps"
+      -
+        filename: "Qt6CoreToolsConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6coretools-config.cmake"
+        kind: "cmake"
+    version_request:
+      version: "6.12.1"
+      version_complete: "6.12.1"
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6CoreTools"
+      search_paths:
+        - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/.."
+        - "/usr/x86_64-w64-mingw32/lib/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "ONLY"
+    candidates:
+      -
+        path: "/usr/lib/cmake/Qt6CoreToolsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib/cmake/qt6coretools-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake"
+      mode: "config"
+      version: "6.12.1"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/usr/lib/cmake"
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr;;/usr/x86_64-w64-mingw32"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:142 (find_dependency)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake:52 (_qt_internal_find_qt_dependencies)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6CoreConfig.cmake:44 (include)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    name: "Qt6EntryPointPrivate"
+    configs:
+      -
+        filename: "Qt6EntryPointPrivate.cps"
+        kind: "cps"
+      -
+        filename: "qt6entrypointprivate.cps"
+        kind: "cps"
+      -
+        filename: "Qt6EntryPointPrivateConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6entrypointprivate-config.cmake"
+        kind: "cmake"
+    version_request:
+      version: "6.12.1"
+      version_complete: "6.12.1"
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6EntryPointPrivate"
+      search_paths:
+        - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/.."
+        - "/usr/x86_64-w64-mingw32/lib/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "ONLY"
+    candidates:
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6EntryPointPrivateConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/qt6entrypointprivate-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfig.cmake"
+      mode: "config"
+      version: "6.12.1"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:3295 (find_program)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake:30 (_qt_internal_setup_deploy_support)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6CoreConfig.cmake:196 (include)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    mode: "program"
+    variable: "WINDEPLOYQT_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "windeployqt"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/lib/qt6/bin/"
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/lib/qt6/bin/windeployqt"
+      - "/home/aam-linux/.local/bin/windeployqt"
+      - "/opt/rocm/bin/windeployqt"
+      - "/home/aam-linux/.cargo/bin/windeployqt"
+      - "/usr/local/sbin/windeployqt"
+      - "/usr/local/bin/windeployqt"
+      - "/usr/bin/windeployqt"
+      - "/var/lib/flatpak/exports/bin/windeployqt"
+      - "/usr/lib/jvm/default/bin/windeployqt"
+      - "/usr/bin/site_perl/windeployqt"
+      - "/usr/bin/vendor_perl/windeployqt"
+      - "/usr/bin/core_perl/windeployqt"
+      - "/home/aam-linux/.local/share/pnpm/bin/windeployqt"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/windeployqt"
+      - "/usr/share/code/bin/copilot-shim/windeployqt"
+      - "/home/linuxbrew/.linuxbrew/bin/windeployqt"
+      - "/home/linuxbrew/.linuxbrew/sbin/windeployqt"
+      - "/usr/bin/windeployqt"
+      - "/usr/sbin/windeployqt"
+      - "/usr/windeployqt"
+      - "/usr/local/bin/windeployqt"
+      - "/usr/local/sbin/windeployqt"
+      - "/usr/local/windeployqt"
+      - "/bin/windeployqt"
+      - "/sbin/windeployqt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    name: "Qt6Core"
+    configs:
+      -
+        filename: "Qt6Core.cps"
+        kind: "cps"
+      -
+        filename: "qt6core.cps"
+        kind: "cps"
+      -
+        filename: "Qt6CoreConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6core-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6Core"
+      search_paths:
+        - "/usr/x86_64-w64-mingw32/lib/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "ONLY"
+    candidates:
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6CoreConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/qt6core-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6CorePrivate/Qt6CoreConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6CorePrivate/qt6core-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6CoreConfig.cmake"
+      mode: "config"
+      version: "6.12.1"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindVulkan.cmake:453 (find_path)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:13 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:37 (_qt_internal_find_third_party_dependencies)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    mode: "path"
+    variable: "Vulkan_INCLUDE_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "vulkan/vulkan.h"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/include/"
+      - "/usr/x86_64-w64-mingw32/usr/"
+      - "/usr/x86_64-w64-mingw32/usr/local/include/"
+      - "/usr/x86_64-w64-mingw32/usr/local/"
+      - "/usr/x86_64-w64-mingw32/include/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/include/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/local/include/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/usr/local/vulkan/vulkan.h"
+      - "/usr/x86_64-w64-mingw32/include/vulkan/vulkan.h"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindVulkan.cmake:460 (find_library)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:13 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:37 (_qt_internal_find_third_party_dependencies)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    mode: "library"
+    variable: "Vulkan_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "vulkan-1"
+    candidate_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/"
+      - "/usr/x86_64-w64-mingw32/usr/"
+      - "/usr/x86_64-w64-mingw32/usr/local/lib/"
+      - "/usr/x86_64-w64-mingw32/usr/local/"
+      - "/usr/x86_64-w64-mingw32/lib/"
+      - "/usr/x86_64-w64-mingw32/bin/"
+    searched_directories:
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/bin/"
+      - "/usr/x86_64-w64-mingw32/opt/rocm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.cargo/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/local/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/"
+      - "/usr/x86_64-w64-mingw32/var/lib/flatpak/exports/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/jvm/default/bin/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/site_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/vendor_perl/"
+      - "/usr/x86_64-w64-mingw32/usr/bin/core_perl/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.local/share/pnpm/bin/"
+      - "/usr/x86_64-w64-mingw32/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/x86_64-w64-mingw32/usr/share/code/bin/copilot-shim/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/bin/"
+      - "/usr/x86_64-w64-mingw32/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/x86_64-w64-mingw32/usr/lib/"
+      - "/usr/x86_64-w64-mingw32/usr/"
+      - "/usr/x86_64-w64-mingw32/usr/local/lib/"
+      - "/usr/x86_64-w64-mingw32/usr/local/"
+      - "/usr/x86_64-w64-mingw32/lib/"
+      - "/usr/x86_64-w64-mingw32/bin/"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/bin"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindVulkan.cmake:493 (find_program)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:13 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:37 (_qt_internal_find_third_party_dependencies)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    mode: "program"
+    variable: "Vulkan_GLSLC_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "glslc"
+    candidate_directories:
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/home/aam-linux/.local/bin/glslc"
+      - "/opt/rocm/bin/glslc"
+      - "/home/aam-linux/.cargo/bin/glslc"
+      - "/usr/local/sbin/glslc"
+      - "/usr/local/bin/glslc"
+    found: "/usr/bin/glslc"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindVulkan.cmake:501 (find_program)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:13 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:34 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake:37 (_qt_internal_find_third_party_dependencies)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake:40 (include)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    mode: "program"
+    variable: "Vulkan_GLSLANG_VALIDATOR_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "glslangValidator"
+    candidate_directories:
+      - "/home/aam-linux/.local/bin/"
+      - "/opt/rocm/bin/"
+      - "/home/aam-linux/.cargo/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/var/lib/flatpak/exports/bin/"
+      - "/usr/lib/jvm/default/bin/"
+      - "/usr/bin/site_perl/"
+      - "/usr/bin/vendor_perl/"
+      - "/usr/bin/core_perl/"
+      - "/home/aam-linux/.local/share/pnpm/bin/"
+      - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/share/code/bin/copilot-shim/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/bin/"
+      - "/sbin/"
+    searched_directories:
+      - "/home/aam-linux/.local/bin/glslangValidator"
+      - "/opt/rocm/bin/glslangValidator"
+      - "/home/aam-linux/.cargo/bin/glslangValidator"
+      - "/usr/local/sbin/glslangValidator"
+      - "/usr/local/bin/glslangValidator"
+    found: "/usr/bin/glslangValidator"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    name: "Qt6Gui"
+    configs:
+      -
+        filename: "Qt6Gui.cps"
+        kind: "cps"
+      -
+        filename: "qt6gui.cps"
+        kind: "cps"
+      -
+        filename: "Qt6GuiConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6gui-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6Gui"
+      search_paths:
+        - "/usr/x86_64-w64-mingw32/lib/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "ONLY"
+    candidates:
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6GuiConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/qt6gui-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6GuiPrivate/Qt6GuiConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6GuiPrivate/qt6gui-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake"
+      mode: "config"
+      version: "6.12.1"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:100 (find_package)"
+      - "/usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsDependencies.cmake:14 (_qt_internal_find_tool_dependencies)"
+      - "/usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfig.cmake:76 (include)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:100 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake:43 (_qt_internal_find_tool_dependencies)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake:40 (include)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    name: "Qt6GuiTools"
+    configs:
+      -
+        filename: "Qt6GuiTools.cps"
+        kind: "cps"
+      -
+        filename: "qt6guitools.cps"
+        kind: "cps"
+      -
+        filename: "Qt6GuiToolsConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6guitools-config.cmake"
+        kind: "cmake"
+    version_request:
+      version: "6.12.1"
+      version_complete: "6.12.1"
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6GuiTools"
+      search_paths:
+        - "/usr/lib/cmake/Qt6WidgetsTools/.."
+        - "/usr/x86_64-w64-mingw32/lib/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "ONLY"
+    candidates:
+      -
+        path: "/usr/lib/cmake/Qt6GuiToolsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib/cmake/qt6guitools-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfig.cmake"
+      mode: "config"
+      version: "6.12.1"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/usr/lib/cmake"
+        - "/usr/lib/cmake"
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr;/usr;/usr/x86_64-w64-mingw32"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:100 (find_package)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake:43 (_qt_internal_find_tool_dependencies)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake:40 (include)"
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    name: "Qt6WidgetsTools"
+    configs:
+      -
+        filename: "Qt6WidgetsTools.cps"
+        kind: "cps"
+      -
+        filename: "qt6widgetstools.cps"
+        kind: "cps"
+      -
+        filename: "Qt6WidgetsToolsConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6widgetstools-config.cmake"
+        kind: "cmake"
+    version_request:
+      version: "6.12.1"
+      version_complete: "6.12.1"
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6WidgetsTools"
+      search_paths:
+        - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/.."
+        - "/usr/x86_64-w64-mingw32/lib/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "ONLY"
+    candidates:
+      -
+        path: "/usr/lib/cmake/Qt6WidgetsToolsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/lib/cmake/qt6widgetstools-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfig.cmake"
+      mode: "config"
+      version: "6.12.1"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/usr/lib/cmake"
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr;/usr/x86_64-w64-mingw32"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:215 (find_package)"
+      - "CMakeLists.txt:49 (find_package)"
+    name: "Qt6Widgets"
+    configs:
+      -
+        filename: "Qt6Widgets.cps"
+        kind: "cps"
+      -
+        filename: "qt6widgets.cps"
+        kind: "cps"
+      -
+        filename: "Qt6WidgetsConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6widgets-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6Widgets"
+      search_paths:
+        - "/usr/x86_64-w64-mingw32/lib/cmake"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: false
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "ONLY"
+    candidates:
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6WidgetsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/qt6widgets-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6WidgetsPrivate/Qt6WidgetsConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6WidgetsPrivate/qt6widgets-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake"
+      mode: "config"
+      version: "6.12.1"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "CMakeLists.txt:49 (find_package)"
+    name: "Qt6"
+    components:
+      -
+        name: "Core"
+        required: true
+        found: false
+      -
+        name: "Gui"
+        required: true
+        found: false
+      -
+        name: "Widgets"
+        required: true
+        found: false
+    configs:
+      -
+        filename: "Qt6.cps"
+        kind: "cps"
+      -
+        filename: "qt6.cps"
+        kind: "cps"
+      -
+        filename: "Qt6Config.cmake"
+        kind: "cmake"
+      -
+        filename: "qt6-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "required_explicit"
+      quiet: false
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "Qt6"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "ONLY"
+    candidates:
+      -
+        path: "/usr/x86_64-w64-mingw32/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cps/Qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cps/qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/share/cps/Qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/share/cps/qt6.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6XmlPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6XmlPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Xml/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Xml/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6WidgetsPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6WidgetsPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6TestPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6TestPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6TestInternalsPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6TestInternalsPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Test/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Test/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6SqlPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6SqlPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Sql/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Sql/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6PrintSupportPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6PrintSupportPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6PrintSupport/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6PrintSupport/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6OpenGLWidgets/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6OpenGLWidgets/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6OpenGLPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6OpenGLPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6OpenGL/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6OpenGL/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6NetworkPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6NetworkPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Network/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Network/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6HostInfo/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6HostInfo/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6GuiPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6GuiPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6FbSupportPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6FbSupportPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6EntryPointPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6EntryPointPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6DeviceDiscoverySupportPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6DeviceDiscoverySupportPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6DBusPrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6DBusPrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6DBus/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6DBus/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6CorePrivate/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6CorePrivate/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Concurrent/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6Concurrent/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6BuildInternals/Qt6Config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6BuildInternals/qt6-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found:
+      path: "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake"
+      mode: "config"
+      version: "6.12.1"
+    search_context:
+      ENV{PATH}:
+        - "/home/aam-linux/.local/bin"
+        - "/opt/rocm/bin"
+        - "/home/aam-linux/.cargo/bin"
+        - "/home/aam-linux/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/var/lib/flatpak/exports/bin"
+        - "/usr/lib/jvm/default/bin"
+        - "/usr/bin/site_perl"
+        - "/usr/bin/vendor_perl"
+        - "/usr/bin/core_perl"
+        - "/home/aam-linux/.local/share/pnpm/bin"
+        - "/home/aam-linux/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/share/code/bin/copilot-shim"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr"
+        - "/usr/local"
+        - "/"
+      CMAKE_FIND_ROOT_PATH: "/usr/x86_64-w64-mingw32"
+      CMAKE_MODULE_PATH:
+        - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6"
+        - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules"
+        - "/usr/x86_64-w64-mingw32/lib/cmake/Qt6/3rdparty/kwin"
+...

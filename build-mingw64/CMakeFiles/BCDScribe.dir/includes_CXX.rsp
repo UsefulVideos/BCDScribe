@@ -1,0 +1,1 @@
+-I"/media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/include" -isystem "/usr/x86_64-w64-mingw32/include/qt6/QtCore" -isystem "/usr/x86_64-w64-mingw32/include/qt6" -isystem "/usr/x86_64-w64-mingw32/lib/qt6/mkspecs/win32-g++" -isystem "/usr/x86_64-w64-mingw32/include/qt6/QtGui" -isystem "/usr/x86_64-w64-mingw32/include/qt6/QtWidgets"

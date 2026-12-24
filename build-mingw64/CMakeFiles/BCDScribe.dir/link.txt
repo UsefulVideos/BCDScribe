@@ -1,0 +1,3 @@
+/usr/bin/cmake -E rm -f CMakeFiles/BCDScribe.dir/objects.a
+/usr/bin/x86_64-w64-mingw32-ar qc CMakeFiles/BCDScribe.dir/objects.a @CMakeFiles/BCDScribe.dir/objects1.rsp
+/usr/bin/x86_64-w64-mingw32-g++ -mwindows -static-libgcc -static-libstdc++ -Wl,--whole-archive CMakeFiles/BCDScribe.dir/objects.a -Wl,--no-whole-archive -o BCDScribe.exe -Wl,--out-implib,libBCDScribe.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/BCDScribe.dir/linkLibs.rsp

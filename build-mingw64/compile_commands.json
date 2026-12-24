@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/build-mingw64",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DMINGW_HAS_SECURE_API=1 -DNOMINMAX -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN32_LEAN_AND_MEAN -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BCDScribe.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.obj -c /media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/mocs_compilation.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/build-mingw64",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DMINGW_HAS_SECURE_API=1 -DNOMINMAX -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN32_LEAN_AND_MEAN -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BCDScribe.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles/BCDScribe.dir/main.cpp.obj -c /media/Backup/C_Projects/BCDScribe/main.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/main.cpp",
+  "output": "CMakeFiles/BCDScribe.dir/main.cpp.obj"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/build-mingw64",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DMINGW_HAS_SECURE_API=1 -DNOMINMAX -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN32_LEAN_AND_MEAN -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BCDScribe.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles/BCDScribe.dir/console.cpp.obj -c /media/Backup/C_Projects/BCDScribe/console.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/console.cpp",
+  "output": "CMakeFiles/BCDScribe.dir/console.cpp.obj"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/build-mingw64",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DMINGW_HAS_SECURE_API=1 -DNOMINMAX -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN32_LEAN_AND_MEAN -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BCDScribe.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj -c /media/Backup/C_Projects/BCDScribe/mainwindow.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/mainwindow.cpp",
+  "output": "CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/build-mingw64",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DMINGW_HAS_SECURE_API=1 -DNOMINMAX -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN32_LEAN_AND_MEAN -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BCDScribe.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles/BCDScribe.dir/bcddevice.cpp.obj -c /media/Backup/C_Projects/BCDScribe/bcddevice.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/bcddevice.cpp",
+  "output": "CMakeFiles/BCDScribe.dir/bcddevice.cpp.obj"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/build-mingw64",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DMINGW_HAS_SECURE_API=1 -DNOMINMAX -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN32_LEAN_AND_MEAN -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BCDScribe.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj -c /media/Backup/C_Projects/BCDScribe/vhddevice.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/vhddevice.cpp",
+  "output": "CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/build-mingw64",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DMINGW_HAS_SECURE_API=1 -DNOMINMAX -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN32_LEAN_AND_MEAN -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/BCDScribe.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj -c /media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp",
+  "output": "CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.obj"
+}
+]

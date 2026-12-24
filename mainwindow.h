@@ -9,15 +9,10 @@
 #include <QPalette>
 #include <QString>
 
-#if defined(BCDSCRIBE_HAVE_HIVEX)
+#if defined(BCDSCRIBE_HAVE_HIVEX) && !defined(_WIN32)
 #include <hivex.h>
 #else
-struct hive_h;
-using hive_node_h = long long;
-using hive_value_h = long long;
-enum hive_type {
-    hive_t_REG_NONE = 0
-};
+#include "bcd_win32_hive.h"
 #endif
 
 class QComboBox;

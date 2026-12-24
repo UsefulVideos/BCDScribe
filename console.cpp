@@ -7,7 +7,11 @@
 #include <QSaveFile>
 #include <QTextStream>
 #include <QUuid>
+#if defined(BCDSCRIBE_HAVE_HIVEX) && !defined(_WIN32)
 #include <hivex.h>
+#else
+#include "bcd_win32_hive.h"
+#endif
 
 #include <cstdlib>
 #include <limits>
