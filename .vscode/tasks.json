@@ -22,7 +22,10 @@
         {
             "type": "shell",
             "label": "Configure & Build BCDScribe",
-            "command": "bash -lc 'set -e; mkdir -p build; if [ -f build/CMakeCache.txt ] && grep -q \"CMAKE_GENERATOR:INTERNAL=Ninja\" build/CMakeCache.txt; then rm -rf build && mkdir -p build; fi; cmake -S . -B build -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make && cmake --build build -j$(nproc)'",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "command": "bash -lc 'set -euo pipefail; mkdir -p build; if [ -f build/CMakeCache.txt ] && grep -q \"CMAKE_GENERATOR:INTERNAL=Ninja\" build/CMakeCache.txt; then rm -rf build && mkdir -p build; fi; cmake -S . -B build -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make && cmake --build build -j$(nproc)'",
             "group": {
                 "kind": "build",
                 "isDefault": false
@@ -36,10 +39,13 @@
         {
             "type": "shell",
             "label": "Package Arch (makepkg)",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
             "dependsOn": [
                 "Configure & Build BCDScribe"
             ],
-            "command": "bash -lc 'set -e; pkgdir=\"${BCDSCRIBE_PKGDIR:-pkgbuild}\"; if [ -d \"$pkgdir\" ]; then cd \"$pkgdir\"; elif [ -f PKGBUILD ]; then pkgdir=\".\"; else echo \"No PKGBUILD found (set BCDSCRIBE_PKGDIR or create pkgbuild/PKGBUILD)\" >&2; exit 1; fi; makepkg -Cf --noconfirm; mkdir -p \"${workspaceFolder}/dist\"; cp -f *.pkg.tar.* \"${workspaceFolder}/dist/\"'",
+            "command": "bash -lc 'set -euo pipefail; pkgdir=\"${BCDSCRIBE_PKGDIR:-packaging}\"; if [ -d \"$pkgdir\" ]; then cd \"$pkgdir\"; elif [ -f PKGBUILD ]; then pkgdir=\".\"; else echo \"No PKGBUILD found (set BCDSCRIBE_PKGDIR or create packaging/PKGBUILD)\" >&2; exit 1; fi; rm -rf src pkg; makepkg -Cf --noconfirm; mkdir -p \"${workspaceFolder}/dist\"; cp -f *.pkg.tar.* \"${workspaceFolder}/dist/\"'",
             "group": {
                 "kind": "build",
                 "isDefault": false
@@ -53,7 +59,10 @@
         {
             "type": "shell",
             "label": "Git Status & Commit",
-            "command": "bash -lc 'set -e; git status -s; read -r -p \"Commit message (empty to skip): \" msg; if [ -n \"$msg\" ]; then git add -A && git commit -m \"$msg\"; fi'",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "command": "bash -lc 'set -euo pipefail; git status -s; read -r -p \"Commit message (empty to skip): \" msg; if [ -n \"$msg\" ]; then git add -A && git commit -m \"$msg\"; fi'",
             "group": {
                 "kind": "none"
             },
@@ -122,7 +131,10 @@
         {
             "type": "shell",
             "label": "Configure & Build BCDScribe (MinGW-w64)",
-            "command": "bash -lc 'set -e; mkdir -p build-mingw64; if [ -f build-mingw64/CMakeCache.txt ] && grep -q \"CMAKE_GENERATOR:INTERNAL=Ninja\" build-mingw64/CMakeCache.txt; then rm -rf build-mingw64 && mkdir -p build-mingw64; fi; if command -v x86_64-w64-mingw32-cmake >/dev/null 2>&1; then x86_64-w64-mingw32-cmake -S . -B build-mingw64 -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make -DBUILD_TESTING=OFF; else cmake -S . -B build-mingw64 -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make -DCMAKE_SYSTEM_NAME=Windows -DCMAKE_C_COMPILER=x86_64-w64-mingw32-gcc -DCMAKE_CXX_COMPILER=x86_64-w64-mingw32-g++ -DCMAKE_FIND_ROOT_PATH=/usr/x86_64-w64-mingw32 -DBUILD_TESTING=OFF; fi && cmake --build build-mingw64 -j$(nproc) && mkdir -p dist && cp -f build-mingw64/BCDScribe.exe dist/BCDScribe-x86_64.exe'",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "command": "bash -lc 'set -euo pipefail; mkdir -p build-mingw64; if [ -f build-mingw64/CMakeCache.txt ] && grep -q \"CMAKE_GENERATOR:INTERNAL=Ninja\" build-mingw64/CMakeCache.txt; then rm -rf build-mingw64 && mkdir -p build-mingw64; fi; if command -v x86_64-w64-mingw32-cmake >/dev/null 2>&1; then x86_64-w64-mingw32-cmake -S . -B build-mingw64 -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make -DBUILD_TESTING=OFF; else cmake -S . -B build-mingw64 -G \"Unix Makefiles\" -DCMAKE_MAKE_PROGRAM=/usr/bin/make -DCMAKE_SYSTEM_NAME=Windows -DCMAKE_C_COMPILER=x86_64-w64-mingw32-gcc -DCMAKE_CXX_COMPILER=x86_64-w64-mingw32-g++ -DCMAKE_FIND_ROOT_PATH=/usr/x86_64-w64-mingw32 -DBUILD_TESTING=OFF; fi && cmake --build build-mingw64 -j$(nproc) && mkdir -p dist && cp -f build-mingw64/BCDScribe.exe dist/BCDScribe-x86_64.exe'",
             "group": {
                 "kind": "build",
                 "isDefault": false
@@ -160,26 +172,33 @@
         },
         {
             "type": "shell",
-            "label": "Git Push & Tag Release",
-            "command": "bash -lc 'set -e; git push; read -r -p \"Release tag (e.g. v0.1.34, empty to skip): \" tag; if [ -n \"$tag\" ]; then git tag -a \"$tag\" -m \"Release $tag\" && git push origin \"$tag\"; fi'",
+            "label": "Git Commit & Sync (Tag Release)",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "command": "bash -lc 'set -euo pipefail; branch=$(git rev-parse --abbrev-ref HEAD); if ! git diff --quiet || ! git diff --cached --quiet || [ -n \"$(git ls-files --others --exclude-standard)\" ]; then git status -s; read -r -p \"Commit message (empty to skip): \" msg; if [ -n \"$msg\" ]; then git add -A && git commit -m \"$msg\"; fi; fi; git fetch origin; if git rev-parse --verify --quiet \"origin/$branch\" >/dev/null; then git pull --rebase --autostash origin \"$branch\"; fi; git push -u origin \"$branch\"; read -r -p \"Release tag (e.g. v0.1.49, empty to skip): \" tag; if [ -n \"$tag\" ]; then if git rev-parse -q --verify \"refs/tags/$tag\" >/dev/null; then echo \"Tag $tag already exists; skipping.\" >&2; else git tag -a \"$tag\" -m \"Release $tag\" && git push origin \"$tag\"; fi; fi'",
             "group": {
                 "kind": "none"
             },
             "problemMatcher": [],
             "presentation": {
                 "reveal": "always",
-                "panel": "shared"
+                "panel": "shared",
+                "focus": true
             }
         },
         {
             "type": "shell",
             "label": "Build Release Bundle (Linux + Windows + Packages)",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
             "dependsOn": [
                 "Build BCDScribe (Linux + Windows)",
                 "Package Arch (makepkg)"
             ],
             "dependsOrder": "sequence",
-            "command": "bash -lc 'set -e; mkdir -p dist; if [ -x ./create-release.sh ]; then ./create-release.sh; fi; ls -lh dist/'",
+            "command": "bash -lc 'set -euo pipefail; mkdir -p dist; if [ -x ./create-release.sh ]; then ./create-release.sh; fi; ls -lh dist/'",
             "group": {
                 "kind": "build",
                 "isDefault": false
