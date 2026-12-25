@@ -48,7 +48,6 @@ BCDScribe_autogen/timestamp: /media/Backup/C_Projects/BCDScribe/CMakeLists.txt \
   /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
   /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargetsPrecheck.cmake \
   /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
-  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdarg.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdbool.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stddef.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdint.h \
@@ -4081,8 +4080,6 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QObject:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/QList:
-
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicSbomFileHelpers.cmake:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/map:
@@ -4427,6 +4424,8 @@ CMakeFiles/4.5.2/CMakeRCCompiler.cmake:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:
 
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/QList:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/cpu_defines.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qpair.h:
@@ -4701,24 +4700,6 @@ BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp:
 
 /usr/share/cmake/Modules/CMakeSystemSpecificInformation.cmake:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtGui/qcursor.h:
-
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/QEvent:
-
-/usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/cxxabi_forced.h:
-
-/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qtwidgetsexports.h:
-
-/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargetsPrecheck.cmake:
-
-/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginTargets.cmake:
-
-/usr/x86_64-w64-mingw32/include/c++/16.2.1/string_view:
-
-/usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_iterator_base_types.h:
-
-/usr/x86_64-w64-mingw32/include/c++/16.2.0/cstddef:
-
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicSbomGenerationHelpers.cmake:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bit:
@@ -4794,8 +4775,6 @@ CMakeFiles/4.5.2/CMakeSystem.cmake:
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qswap.h:
 
 /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake:
-
-CMakeFiles/4.5.2/CMakeCXXCompiler.cmake:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qsharedpointer_impl.h:
 
@@ -4901,6 +4880,24 @@ CMakeFiles/4.5.2/CMakeCXXCompiler.cmake:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/enable_special_members.h:
 
+/usr/x86_64-w64-mingw32/include/qt6/QtGui/qcursor.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/QEvent:
+
+/usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/cxxabi_forced.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qtwidgetsexports.h:
+
+/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargetsPrecheck.cmake:
+
+/usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QWindowsDirect2DIntegrationPluginTargets.cmake:
+
+/usr/x86_64-w64-mingw32/include/c++/16.2.1/string_view:
+
+/usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_iterator_base_types.h:
+
+/usr/x86_64-w64-mingw32/include/c++/16.2.0/cstddef:
+
 /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.0/ctime:
@@ -4924,6 +4921,8 @@ BCDScribe_autogen/moc_predefs.h:
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qdirlisting.h:
 
 /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/syslimits.h:
+
+CMakeFiles/4.5.2/CMakeCXXCompiler.cmake:
 
 /usr/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake:
 
@@ -5067,6 +5066,22 @@ BCDScribe_autogen/moc_predefs.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ptr_traits.h:
 
+/usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersion.cmake:
+
+/usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/exception.h:
+
+/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicCMakeEarlyPolicyHelpers.cmake:
+
+/usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/functexcept.h:
+
+/usr/x86_64-w64-mingw32/include/_mingw_unicode.h:
+
+/usr/x86_64-w64-mingw32/include/windef.h:
+
+/usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/uses_allocator_args.h:
+
+/usr/x86_64-w64-mingw32/include/c++/16.2.0/ext/numeric_traits.h:
+
 /usr/share/cmake/Modules/Platform/Windows-windres.cmake:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qlabel.h:
@@ -5088,22 +5103,6 @@ BCDScribe_autogen/moc_predefs.h:
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtemporaryfile.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/new_except.h:
-
-/usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersion.cmake:
-
-/usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/exception.h:
-
-/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicCMakeEarlyPolicyHelpers.cmake:
-
-/usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/functexcept.h:
-
-/usr/x86_64-w64-mingw32/include/_mingw_unicode.h:
-
-/usr/x86_64-w64-mingw32/include/windef.h:
-
-/usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/uses_allocator_args.h:
-
-/usr/x86_64-w64-mingw32/include/c++/16.2.0/ext/numeric_traits.h:
 
 /usr/share/cmake/Modules/Platform/Linker/GNU.cmake:
 
@@ -5180,8 +5179,6 @@ BCDScribe_autogen/moc_predefs.h:
 /usr/x86_64-w64-mingw32/include/c++/16.2.0/cerrno:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:
-
-/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdarg.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/char_traits.h:
 
