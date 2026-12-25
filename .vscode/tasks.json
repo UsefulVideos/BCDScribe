@@ -7,7 +7,7 @@
             "options": {
                 "cwd": "${workspaceFolder}"
             },
-            "command": "bash -lc 'set -euo pipefail; rm -rf build build-mingw64 dist/BCDScribe-x86_64.AppImage dist/BCDScribe-x86_64.exe dist/BCDScribe.exe dist/BCDScribe-x86_64-windows.zip dist/bcdscribe-git-*.pkg.tar.*'",
+            "command": "bash -lc 'set -euo pipefail; rm -rf build build-mingw64 build-appimage* packaging/src packaging/pkg dist/BCDScribe-x86_64.AppImage dist/BCDScribe-x86_64.exe dist/BCDScribe.exe dist/BCDScribe-x86_64-windows.zip dist/bcdscribe-git-*.pkg.tar.* packaging/bcdscribe-git-*.pkg.tar.*'",
             "group": {
                 "kind": "build",
                 "isDefault": false
@@ -67,22 +67,6 @@
             "group": {
                 "kind": "build",
                 "isDefault": false
-            },
-            "problemMatcher": [],
-            "presentation": {
-                "reveal": "always",
-                "panel": "shared"
-            }
-        },
-        {
-            "type": "shell",
-            "label": "Git Status & Commit",
-            "options": {
-                "cwd": "${workspaceFolder}"
-            },
-            "command": "bash -lc 'set -euo pipefail; git status -s; read -r -p \"Commit message (empty to skip): \" msg; if [ -n \"$msg\" ]; then git add -A && git commit -m \"$msg\"; fi'",
-            "group": {
-                "kind": "none"
             },
             "problemMatcher": [],
             "presentation": {
@@ -190,6 +174,22 @@
         },
         {
             "type": "shell",
+            "label": "Git Status & Commit",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "command": "bash -lc 'set -euo pipefail; git status -s; read -r -p \"Commit message (empty to skip): \" msg; if [ -n \"$msg\" ]; then git add -A && git commit -m \"$msg\"; fi'",
+            "group": {
+                "kind": "none"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        },
+        {
+            "type": "shell",
             "label": "Git Commit & Sync (Tag Release)",
             "options": {
                 "cwd": "${workspaceFolder}"
@@ -212,6 +212,7 @@
                 "cwd": "${workspaceFolder}"
             },
             "dependsOn": [
+                "Clean Prebuilt Binaries",
                 "Build BCDScribe (Linux + Windows)",
                 "Package Arch (makepkg)"
             ],
