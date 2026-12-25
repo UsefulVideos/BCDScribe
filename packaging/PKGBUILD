@@ -1,6 +1,6 @@
 # Maintainer: UsefulVideos
 pkgname=bcdscribe-git
-pkgver=0.1.52.r2.g3bef7d9
+pkgver=0.1.53.r1.g0dfaaa2
 pkgrel=1
 pkgdesc="Windows BCD store and VHD editor for Linux"
 arch=('x86_64')
@@ -15,8 +15,9 @@ sha256sums=('SKIP')
 
 pkgver() {
     cd "$srcdir/BCDScribe"
-    git describe --long --tags --abbrev=7 2>/dev/null | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g' ||
-    printf "r%s.%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
+    git describe --long --tags --abbrev=7 2>/dev/null \
+        | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g' \
+        || printf "r%s.%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
 }
 
 build() {
@@ -24,15 +25,28 @@ build() {
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DBUILD_TESTING=OFF
-    cmake --build build --target BCDScribe -j"$(nproc)"
+    cmake --build build --target bcdscribe -j"$(nproc)"
 }
 
 package() {
     DESTDIR="$pkgdir" cmake --install build
 
+    # Move the real binary out of the way so /usr/bin/bcdscribe is the pkexec wrapper
+    install -Dm755 "$pkgdir/usr/bin/bcdscribe" "$pkgdir/usr/lib/bcdscribe/bcdscribe"
+
     install -Dm755 /dev/stdin "$pkgdir/usr/bin/bcdscribe" << 'WRAPPER'
 #!/usr/bin/env bash
-exec pkexec env QT_QPA_PLATFORM=xcb DISPLAY="$DISPLAY" XAUTHORITY="$XAUTHORITY" /usr/bin/BCDScribe "$@"
+env_args=()
+[[ -n "${DISPLAY:-}" ]] && env_args+=("DISPLAY=$DISPLAY")
+[[ -n "${XAUTHORITY:-}" ]] && env_args+=("XAUTHORITY=$XAUTHORITY")
+if [[ -n "${WAYLAND_DISPLAY:-}" ]]; then
+    env_args+=("QT_QPA_PLATFORM=wayland" "WAYLAND_DISPLAY=$WAYLAND_DISPLAY")
+else
+    env_args+=("QT_QPA_PLATFORM=xcb")
+fi
+[[ -n "${XDG_RUNTIME_DIR:-}" ]] && env_args+=("XDG_RUNTIME_DIR=$XDG_RUNTIME_DIR")
+
+exec pkexec env "${env_args[@]}" /usr/lib/bcdscribe/bcdscribe "$@"
 WRAPPER
 
     if [[ -f "$pkgdir/usr/share/applications/BCDScribe.desktop" ]]; then

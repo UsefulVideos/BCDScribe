@@ -60,7 +60,7 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
-add_executable(BCDScribe WIN32
+add_executable(bcdscribe WIN32
     main.cpp
     console.h
     console.cpp
@@ -73,28 +73,28 @@ add_executable(BCDScribe WIN32
     resources.qrc
 )
 
-target_link_libraries(BCDScribe PRIVATE
+target_link_libraries(bcdscribe PRIVATE
     ${BCDSCRIBE_QT_PREFIX}::Core
     ${BCDSCRIBE_QT_PREFIX}::Gui
     ${BCDSCRIBE_QT_PREFIX}::Widgets
 )
-target_compile_definitions(BCDScribe PRIVATE
+target_compile_definitions(bcdscribe PRIVATE
     BCDSCRIBE_GITHUB_REPOSITORY="${BCDSCRIBE_GITHUB_REPOSITORY}"
 )
 
 if(BCDSCRIBE_IS_MINGW)
-    target_sources(BCDScribe PRIVATE
+    target_sources(bcdscribe PRIVATE
         bcd_win32_hive.h
         bcd_win32_hive.cpp
     )
-    target_compile_definitions(BCDScribe PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
+    target_compile_definitions(bcdscribe PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
     if(BCDSCRIBE_USE_QT5)
-        target_compile_definitions(BCDScribe PRIVATE _WIN32_WINNT=0x0501 WINVER=0x0501)
-        target_link_options(BCDScribe PRIVATE -Wl,--subsystem,windows:5.01)
+        target_compile_definitions(bcdscribe PRIVATE _WIN32_WINNT=0x0501 WINVER=0x0501)
+        target_link_options(bcdscribe PRIVATE -Wl,--subsystem,windows:5.01)
     endif()
     if(MINGW)
         # Prefer static libgcc/libstdc++ when cross-compiling so Windows/Wine runs without extra runtime DLLs
-        target_link_options(BCDScribe PRIVATE -static-libgcc -static-libstdc++)
+        target_link_options(bcdscribe PRIVATE -static-libgcc -static-libstdc++)
     endif()
 elseif(UNIX AND NOT APPLE)
     find_package(PkgConfig QUIET)
@@ -102,20 +102,20 @@ elseif(UNIX AND NOT APPLE)
         pkg_check_modules(HIVEX QUIET hivex)
     endif()
     if(HIVEX_FOUND)
-        target_include_directories(BCDScribe PRIVATE ${HIVEX_INCLUDE_DIRS})
-        target_link_libraries(BCDScribe PRIVATE ${HIVEX_LIBRARIES})
+        target_include_directories(bcdscribe PRIVATE ${HIVEX_INCLUDE_DIRS})
+        target_link_libraries(bcdscribe PRIVATE ${HIVEX_LIBRARIES})
     else()
-        target_link_libraries(BCDScribe PRIVATE hivex)
+        target_link_libraries(bcdscribe PRIVATE hivex)
     endif()
-    target_compile_definitions(BCDScribe PRIVATE BCDSCRIBE_HAVE_HIVEX=1)
+    target_compile_definitions(bcdscribe PRIVATE BCDSCRIBE_HAVE_HIVEX=1)
 elseif(WIN32)
-    target_sources(BCDScribe PRIVATE
+    target_sources(bcdscribe PRIVATE
         bcd_win32_hive.h
         bcd_win32_hive.cpp
     )
-    target_compile_definitions(BCDScribe PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
+    target_compile_definitions(bcdscribe PRIVATE NOMINMAX WIN32_LEAN_AND_MEAN)
     if(BCDSCRIBE_USE_QT5)
-        target_compile_definitions(BCDScribe PRIVATE _WIN32_WINNT=0x0501 WINVER=0x0501)
+        target_compile_definitions(bcdscribe PRIVATE _WIN32_WINNT=0x0501 WINVER=0x0501)
     endif()
 endif()
 
@@ -130,18 +130,18 @@ if(BUILD_TESTING AND NOT (CMAKE_CROSSCOMPILING AND BCDSCRIBE_IS_MINGW))
     )
     target_link_libraries(BCDScribeDeviceDescriptorTests PRIVATE ${BCDSCRIBE_QT_PREFIX}::Core)
     add_test(NAME BCDScribeDeviceDescriptorTests COMMAND BCDScribeDeviceDescriptorTests)
-    add_test(NAME BCDScribeConsoleHelp COMMAND BCDScribe --help)
-    add_test(NAME BCDScribeConsoleVersion COMMAND BCDScribe --version)
+    add_test(NAME BCDScribeConsoleHelp COMMAND bcdscribe --help)
+    add_test(NAME BCDScribeConsoleVersion COMMAND bcdscribe --version)
 endif()
 
-install(TARGETS BCDScribe
+install(TARGETS bcdscribe
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
 if(UNIX AND NOT APPLE AND NOT BCDSCRIBE_IS_MINGW)
     install(FILES BCDScribe.desktop
         DESTINATION ${CMAKE_INSTALL_DATADIR}/applications
     )
-    install(FILES packaging/BCDScribe.svg
+    install(FILES packaging/BCDScribe.svg RENAME bcdscribe.svg
         DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps
     )
 endif()
@@ -156,7 +156,7 @@ if(CMAKE_HOST_SYSTEM_NAME STREQUAL "Linux" AND NOT BCDSCRIBE_IS_MINGW AND
         VERBATIM
         COMMENT "Building BCDScribe AppImage"
     )
-    add_dependencies(build_appimage BCDScribe)
+    add_dependencies(build_appimage bcdscribe)
 endif()
 
 if(GIT_FOUND AND UNIX AND NOT APPLE AND NOT BCDSCRIBE_IS_MINGW)
@@ -167,7 +167,7 @@ if(GIT_FOUND AND UNIX AND NOT APPLE AND NOT BCDSCRIBE_IS_MINGW)
         VERBATIM
         COMMENT "Committing and pushing repository changes when origin is configured"
     )
-    add_dependencies(git_update BCDScribe)
+    add_dependencies(git_update bcdscribe)
     if(TARGET build_appimage)
         add_dependencies(git_update build_appimage)
 

@@ -80,7 +80,7 @@ cmake -S "$ROOT_DIR" -B "$BUILD_DIR" \
     "${GENERATOR_ARGS[@]}" \
     -DCMAKE_BUILD_TYPE=Release \
     -DCMAKE_INSTALL_PREFIX=/usr
-cmake --build "$BUILD_DIR" --target BCDScribe --parallel
+cmake --build "$BUILD_DIR" --target bcdscribe --parallel
 cmake --install "$BUILD_DIR" --prefix "$APPDIR/usr"
 
 # 1. Run primary Qt plugin deployment configuration step
