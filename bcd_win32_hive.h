@@ -34,7 +34,7 @@ enum {
 
 #ifdef __cplusplus
 extern "C" {
-    #endif
+#endif
 
     hive_h *hivex_open(const char *filename, int flags);
     int hivex_close(hive_h *h);
@@ -55,11 +55,12 @@ extern "C" {
     uint64_t hivex_value_qword(hive_h *h, hive_value_h val);
     char *hivex_value_string(hive_h *h, hive_value_h val);
 
-    #ifdef __cplusplus
+#ifdef __cplusplus
 }
 #endif
 
-// Helper used by Windows backend to stage/unload offline hives via `reg.exe`
+// Helpers used by Windows backend to stage/unload offline hives via `reg.exe`
 bool bcd_win32_reg_load_hive(const QString &keyName, const QString &hivePath, QString *errorOut = nullptr);
 bool bcd_win32_reg_unload_hive(const QString &keyName, QString *errorOut = nullptr);
 bool bcd_win32_reg_save_hive(const QString &keyName, const QString &outputPath, QString *errorOut = nullptr);
+bool bcd_win32_hive_is_available(QString *reasonOut = nullptr);

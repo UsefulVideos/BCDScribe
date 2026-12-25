@@ -14,6 +14,9 @@
 # EXTERNAL cache entries
 ########################
 
+//Build against Qt5 (e.g. Qt 5.6 LTS for legacy Windows XP targets)
+BCDSCRIBE_USE_QT5:BOOL=OFF
+
 //Value Computed by CMake
 BCDScribe_BINARY_DIR:STATIC=/media/Backup/C_Projects/BCDScribe/build-mingw64
 
