@@ -111,12 +111,15 @@ else
     NOTES_START=(--notes-start-tag "$LATEST_TAG")
 fi
 
+# Prefer the freshly built MinGW-w64 binary from build-mingw64 before dist fallbacks
 if [[ -z "$EXE_PATH" ]]; then
     for candidate in \
-        "$REPOSITORY_DIR/dist/BCDScribe-x86_64.exe" \
-        "$REPOSITORY_DIR/dist/BCDScribe.exe" \
+        "$REPOSITORY_DIR/build-mingw64/bcdscribe.exe" \
+        "$REPOSITORY_DIR/build-mingw64/src/bcdscribe.exe" \
         "$REPOSITORY_DIR/build-mingw64/BCDScribe.exe" \
-        "$REPOSITORY_DIR/build-mingw64/src/BCDScribe.exe"
+        "$REPOSITORY_DIR/build-mingw64/src/BCDScribe.exe" \
+        "$REPOSITORY_DIR/dist/BCDScribe-x86_64.exe" \
+        "$REPOSITORY_DIR/dist/BCDScribe.exe"
     do
         if [[ -f "$candidate" ]]; then
             EXE_PATH="$candidate"
@@ -146,10 +149,18 @@ if [[ -z "$EXE_PATH" ]] && (( ! DRY_RUN )) &&
             -DBUILD_TESTING=OFF
     fi
     cmake --build "$MINGW_BUILD_DIR" -j"$(nproc)"
-    if [[ -f "$MINGW_BUILD_DIR/BCDScribe.exe" ]]; then
-        EXE_PATH="$REPOSITORY_DIR/dist/BCDScribe-x86_64.exe"
-        cp -f "$MINGW_BUILD_DIR/BCDScribe.exe" "$EXE_PATH"
-    fi
+    for built_exe in \
+        "$MINGW_BUILD_DIR/bcdscribe.exe" \
+        "$MINGW_BUILD_DIR/src/bcdscribe.exe" \
+        "$MINGW_BUILD_DIR/BCDScribe.exe" \
+        "$MINGW_BUILD_DIR/src/BCDScribe.exe"
+    do
+        if [[ -f "$built_exe" ]]; then
+            EXE_PATH="$REPOSITORY_DIR/dist/BCDScribe-x86_64.exe"
+            cp -f "$built_exe" "$EXE_PATH"
+            break
+        fi
+    done
 fi
 
 # Bundle MinGW-w64 runtime DLLs and Qt6 qwindows plugin into a standalone Windows zip
@@ -210,28 +221,35 @@ fi
 # Rebuild Arch package on demand if missing or stale for the release commit/tag
 EXPECTED_PKG_VER="$(git -C "$REPOSITORY_DIR" describe --long --tags --abbrev=7 2>/dev/null \
     | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g' || true)"
+PKG_DIR="$REPOSITORY_DIR/packaging"
+
+find_matching_pkg() {
+    local dir="$1"
+    local ver="$2"
+    [[ -n "$ver" ]] || return 0
+    ls -t "$dir"/bcdscribe-git-"${ver}"-*.pkg.tar.zst "$REPOSITORY_DIR"/dist/bcdscribe-git-"${ver}"-*.pkg.tar.zst 2>/dev/null | head -n 1 || true
+}
+
 if [[ -z "$PKG_PATH" ]]; then
-    if [[ -n "$EXPECTED_PKG_VER" ]]; then
-        PKG_PATH="$(ls -t "$REPOSITORY_DIR"/packaging/bcdscribe-git-"${EXPECTED_PKG_VER}"-*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
-    fi
-    if [[ -z "$PKG_PATH" ]] && (( ! DRY_RUN )) && command -v makepkg >/dev/null 2>&1; then
-        PKG_DIR="$REPOSITORY_DIR/packaging"
-        (
-            cd "$PKG_DIR"
-            rm -rf src pkg
-            makepkg -Cf --noconfirm
-            cp -f ./*.pkg.tar.* "$REPOSITORY_DIR/dist/" 2>/dev/null || true
-        )
-        if [[ -n "$EXPECTED_PKG_VER" ]]; then
-            PKG_PATH="$(ls -t "$PKG_DIR"/bcdscribe-git-"${EXPECTED_PKG_VER}"-*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
-        fi
-        if [[ -z "$PKG_PATH" ]]; then
-            PKG_PATH="$(ls -t "$PKG_DIR"/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
-        fi
-    fi
+    PKG_PATH="$(find_matching_pkg "$PKG_DIR" "$EXPECTED_PKG_VER")"
+fi
+
+if [[ -z "$PKG_PATH" ]] && (( ! DRY_RUN )) && command -v makepkg >/dev/null 2>&1; then
+    rm -f "$PKG_DIR"/bcdscribe-git-*.pkg.tar.* "$REPOSITORY_DIR"/dist/bcdscribe-git-*.pkg.tar.*
+    (
+        cd "$PKG_DIR"
+        rm -rf src pkg
+        makepkg -Cf --noconfirm
+        cp -f ./*.pkg.tar.* "$REPOSITORY_DIR/dist/" 2>/dev/null || true
+    )
+    PKG_PATH="$(find_matching_pkg "$PKG_DIR" "$EXPECTED_PKG_VER")"
     if [[ -z "$PKG_PATH" ]]; then
-        PKG_PATH="$(ls -t "$REPOSITORY_DIR"/packaging/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
+        PKG_PATH="$(ls -t "$PKG_DIR"/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
     fi
+fi
+
+if [[ -z "$PKG_PATH" ]]; then
+    PKG_PATH="$(ls -t "$PKG_DIR"/*.pkg.tar.zst "$REPOSITORY_DIR"/dist/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
 fi
 
 if [[ -n "$PKG_PATH" && -n "$EXPECTED_PKG_VER" ]] && [[ "$(basename "$PKG_PATH")" != bcdscribe-git-"${EXPECTED_PKG_VER}"-* ]]; then
