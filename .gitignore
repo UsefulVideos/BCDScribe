@@ -16,3 +16,4 @@
 *.AppImage
 *.pkg.tar.*
 /BCDScribe
+/build-appimage-Ninja/
