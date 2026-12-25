@@ -1,6 +1,6 @@
 # Maintainer: UsefulVideos
 pkgname=bcdscribe-git
-pkgver=0.1.56.r1.gc47ef2d
+pkgver=0.1.58.r1.gdd355b4
 pkgrel=1
 pkgdesc="Windows BCD store and VHD editor for Linux"
 arch=('x86_64')
@@ -15,9 +15,31 @@ sha256sums=('SKIP')
 
 pkgver() {
     cd "$srcdir/BCDScribe"
-    git describe --long --tags --abbrev=7 2>/dev/null \
-        | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g' \
-        || printf "r%s.%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
+
+    local latest_tag base_ver commits hash major minor patch
+    latest_tag=$(git describe --tags --abbrev=0 2>/dev/null || true)
+    hash=$(git rev-parse --short=7 HEAD)
+
+    if [[ -n "$latest_tag" ]]; then
+        base_ver="${latest_tag#v}"
+        commits=$(git rev-list --count "${latest_tag}..HEAD" 2>/dev/null || echo 0)
+
+        if [[ "$commits" -gt 0 && "$base_ver" =~ ^([0-9]+)\.([0-9]+)\.([0-9]+)$ ]]; then
+            major="${BASH_REMATCH[1]}"
+            minor="${BASH_REMATCH[2]}"
+            patch="${BASH_REMATCH[3]}"
+            printf "%s.%s.%s.r%s.g%s" "$major" "$minor" "$((patch + 1))" "$commits" "$hash"
+            return
+        fi
+
+        if [[ "$commits" -eq 0 ]]; then
+            printf "%s" "$base_ver"
+            return
+        fi
+    fi
+
+    commits=$(git rev-list --count HEAD)
+    printf "0.1.0.r%s.g%s" "$commits" "$hash"
 }
 
 build() {
