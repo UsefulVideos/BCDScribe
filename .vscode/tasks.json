@@ -50,6 +50,84 @@
             }
         },
         {
+            "type": "shell",
+            "label": "Package Arch (makepkg)",
+            "dependsOn": [
+                "Configure & Build BCDScribe"
+            ],
+            "command": "bash -lc 'set -e; pkgdir=\"${BCDSCRIBE_PKGDIR:-pkgbuild}\"; if [ -d \"$pkgdir\" ]; then cd \"$pkgdir\"; elif [ -f PKGBUILD ]; then pkgdir=\".\"; else echo \"No PKGBUILD found (set BCDSCRIBE_PKGDIR or create pkgbuild/PKGBUILD)\" >&2; exit 1; fi; makepkg -Cf --noconfirm; mkdir -p \"${workspaceFolder}/dist\"; cp -f *.pkg.tar.* \"${workspaceFolder}/dist/\"'",
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        },
+        {
+            "type": "shell",
+            "label": "Install Arch Package (pacman -U)",
+            "dependsOn": [
+                "Package Arch (makepkg)"
+            ],
+            "command": "bash -lc 'set -e; shopt -s nullglob; pkgs=(dist/*.pkg.tar.zst dist/*.pkg.tar.*); if [ ${#pkgs[@]} -eq 0 ]; then echo \"No package archive found in dist/\" >&2; exit 1; fi; latest=$(ls -t \"${pkgs[@]}\" | head -n 1); echo \"Installing $latest\"; sudo pacman -U \"$latest\" --overwrite \"*\" --noconfirm'",
+            "group": {
+                "kind": "none"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        },
+        {
+            "type": "shell",
+            "label": "Git Status & Commit",
+            "command": "bash -lc 'set -e; git status -s; read -r -p \"Commit message (empty to skip): \" msg; if [ -n \"$msg\" ]; then git add -A && git commit -m \"$msg\"; fi'",
+            "group": {
+                "kind": "none"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        },
+        {
+            "type": "shell",
+            "label": "Git Push & Tag Release",
+            "command": "bash -lc 'set -e; git push; read -r -p \"Release tag (e.g. v0.1.34, empty to skip): \" tag; if [ -n \"$tag\" ]; then git tag -a \"$tag\" -m \"Release $tag\" && git push origin \"$tag\"; fi'",
+            "group": {
+                "kind": "none"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        },
+        {
+            "type": "shell",
+            "label": "Build Release Bundle (Linux + Windows + Packages)",
+            "dependsOn": [
+                "Build BCDScribe (Linux + Windows)",
+                "Package Arch (makepkg)"
+            ],
+            "dependsOrder": "sequence",
+            "command": "bash -lc 'set -e; mkdir -p dist; if [ -x ./create-release.sh ]; then ./create-release.sh; fi; ls -lh dist/'",
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        },
+        {
             "type": "cmake",
             "label": "CMake: build",
             "command": "build",
