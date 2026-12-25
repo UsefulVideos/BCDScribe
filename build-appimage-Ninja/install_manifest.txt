@@ -1,3 +1,0 @@
-/tmp/tmp.tRCllxybtd/usr/bin/BCDScribe
-/tmp/tmp.tRCllxybtd/usr/share/applications/BCDScribe.desktop
-/tmp/tmp.tRCllxybtd/usr/share/icons/hicolor/scalable/apps/BCDScribe.svg

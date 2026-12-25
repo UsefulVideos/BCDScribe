@@ -1,4 +1,0 @@
-# Hashes of file build rules.
-20a2cf58a7864e73ca1b98da5bcd176c BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp
-aabe8e0bbf9dda82a7eea7fb67cac65a BCDScribe_autogen/timestamp
-65769bcbd6da328eaca5fbd00a109344 CMakeFiles/BCDScribe_autogen

@@ -1,9 +1,0 @@
-/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/BCDScribe.dir
-/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/edit_cache.dir
-/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/rebuild_cache.dir
-/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/list_install_components.dir
-/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/install.dir
-/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/install/local.dir
-/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/install/strip.dir
-/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/BCDScribe_autogen_timestamp_deps.dir
-/media/Backup/C_Projects/BCDScribe/build-mingw64/CMakeFiles/BCDScribe_autogen.dir

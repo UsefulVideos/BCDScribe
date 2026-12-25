@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/media/Backup/C_Projects/BCDScribe/build-mingw64/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

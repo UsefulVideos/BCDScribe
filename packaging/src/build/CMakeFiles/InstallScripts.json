@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/media/Backup/C_Projects/BCDScribe/packaging/src/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
