@@ -45,7 +45,6 @@ BCDScribe_autogen/timestamp: \
 	/usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
 	/usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargetsPrecheck.cmake \
 	/usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
-	/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdbool.h \
 	/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stddef.h \
 	/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdint.h \
 	/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/syslimits.h \
