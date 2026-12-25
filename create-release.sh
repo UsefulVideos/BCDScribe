@@ -218,9 +218,8 @@ if [[ -n "$EXE_PATH" && -f "$EXE_PATH" ]] && command -v zip >/dev/null 2>&1; the
     fi
 fi
 
-# Rebuild Arch package on demand if missing or stale for the release commit/tag
-EXPECTED_PKG_VER="$(git -C "$REPOSITORY_DIR" describe --long --tags --abbrev=7 2>/dev/null \
-    | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g' || true)"
+# Rebuild Arch package on demand to match the exact release version being published
+RELEASE_PKG_VER="${NEXT_TAG#v}"
 PKG_DIR="$REPOSITORY_DIR/packaging"
 
 find_matching_pkg() {
@@ -231,7 +230,7 @@ find_matching_pkg() {
 }
 
 if [[ -z "$PKG_PATH" ]]; then
-    PKG_PATH="$(find_matching_pkg "$PKG_DIR" "$EXPECTED_PKG_VER")"
+    PKG_PATH="$(find_matching_pkg "$PKG_DIR" "$RELEASE_PKG_VER")"
 fi
 
 if [[ -z "$PKG_PATH" ]] && (( ! DRY_RUN )) && command -v makepkg >/dev/null 2>&1; then
@@ -239,22 +238,23 @@ if [[ -z "$PKG_PATH" ]] && (( ! DRY_RUN )) && command -v makepkg >/dev/null 2>&1
     (
         cd "$PKG_DIR"
         rm -rf src pkg
-        makepkg -Cf --noconfirm
+        BCDSCRIBE_RELEASE_VER="$RELEASE_PKG_VER" makepkg -Cf --noconfirm
         cp -f ./*.pkg.tar.* "$REPOSITORY_DIR/dist/" 2>/dev/null || true
     )
-    PKG_PATH="$(find_matching_pkg "$PKG_DIR" "$EXPECTED_PKG_VER")"
-    if [[ -z "$PKG_PATH" ]]; then
-        PKG_PATH="$(ls -t "$PKG_DIR"/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
+    PKG_PATH="$(find_matching_pkg "$PKG_DIR" "$RELEASE_PKG_VER")"
+fi
+
+if [[ -n "$PKG_PATH" && -f "$PKG_PATH" ]]; then
+    PKG_BASENAME="$(basename "$PKG_PATH")"
+    if [[ "$PKG_BASENAME" != bcdscribe-git-"${RELEASE_PKG_VER}"-* ]]; then
+        printf 'Error: Arch package %s does not match release version %s.\n' \
+            "$PKG_BASENAME" "$RELEASE_PKG_VER" >&2
+        exit 1
     fi
-fi
-
-if [[ -z "$PKG_PATH" ]]; then
-    PKG_PATH="$(ls -t "$PKG_DIR"/*.pkg.tar.zst "$REPOSITORY_DIR"/dist/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
-fi
-
-if [[ -n "$PKG_PATH" && -n "$EXPECTED_PKG_VER" ]] && [[ "$(basename "$PKG_PATH")" != bcdscribe-git-"${EXPECTED_PKG_VER}"-* ]]; then
-    printf 'Warning: Arch package %s does not match expected version %s for %s.\n' \
-        "$(basename "$PKG_PATH")" "$EXPECTED_PKG_VER" "$NEXT_TAG" >&2
+elif (( ! DRY_RUN )); then
+    printf 'Error: no Arch package matching %s found for %s.\n' \
+        "$RELEASE_PKG_VER" "$NEXT_TAG" >&2
+    exit 1
 fi
 
 ASSETS=()
