@@ -48,7 +48,6 @@ BCDScribe_autogen/timestamp: /media/Backup/C_Projects/BCDScribe/CMakeLists.txt \
   /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
   /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargetsPrecheck.cmake \
   /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
-  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/limits.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mm_malloc.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdarg.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdbool.h \
@@ -1070,21 +1069,139 @@ CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.obj: BCDScribe_a
 
 CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj: /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.cpp \
   /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/adxintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/ammintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxavx512intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxbf16intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxcomplexintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxfp16intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxfp8intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxint8intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxmovrsintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxtf32intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxtileintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2bf16intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2convertintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2copyintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2mediaintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2minmaxintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2satcvtintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx2intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bf16intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bf16vlintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bitalgintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bitalgvlintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bmmintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bmmvlintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bwintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512cdintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512dqintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512fintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512fp16intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512fp16vlintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512ifmaintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512ifmavlintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vbmi2intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vbmi2vlintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vbmiintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vbmivlintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vlbwintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vldqintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vlintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vnniintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vnnivlintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vp2intersectintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vp2intersectvlintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vpopcntdqintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vpopcntdqvlintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxifmaintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxneconvertintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxvnniint16intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxvnniint8intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxvnniintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/bmi2intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/bmiintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/cetintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/cldemoteintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/clflushoptintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/clwbintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/clzerointrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/cmpccxaddintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/emmintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/enqcmdintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/f16cintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/fma4intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/fmaintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/fxsrintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/gfniintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/hresetintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/ia32intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/immintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/keylockerintrin.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/limits.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/lwpintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/lzcntintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mm3dnow.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mm_malloc.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mmintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/movdirintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/movrsintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mwaitintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mwaitxintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/pconfigintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/pkuintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/pmmintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/popcntintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/prfchiintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/prfchwintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/raointintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/rdseedintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/rtmintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/serializeintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/sgxintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/sha512intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/shaintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/sm3intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/sm4intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/smmintrin.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdarg.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdbool.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stddef.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdint.h \
   /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/syslimits.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/tbmintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/tmmintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/tsxldtrkintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/uintrintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/usermsrintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/vaesintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/vpclmulqdqintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/waitpkgintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/wbnoinvdintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/wmmintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/x86gprintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/x86intrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xmmintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xopintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xsavecintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xsaveintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xsaveoptintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xsavesintrin.h \
+  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xtestintrin.h \
   /usr/x86_64-w64-mingw32/include/_mingw.h \
   /usr/x86_64-w64-mingw32/include/_mingw_mac.h \
   /usr/x86_64-w64-mingw32/include/_mingw_off_t.h \
   /usr/x86_64-w64-mingw32/include/_mingw_secapi.h \
   /usr/x86_64-w64-mingw32/include/_mingw_stat64.h \
   /usr/x86_64-w64-mingw32/include/_mingw_stdarg.h \
+  /usr/x86_64-w64-mingw32/include/_mingw_unicode.h \
   /usr/x86_64-w64-mingw32/include/_timeval.h \
+  /usr/x86_64-w64-mingw32/include/apiset.h \
+  /usr/x86_64-w64-mingw32/include/apisetcconv.h \
   /usr/x86_64-w64-mingw32/include/assert.h \
+  /usr/x86_64-w64-mingw32/include/basetsd.h \
+  /usr/x86_64-w64-mingw32/include/bemapiset.h \
   /usr/x86_64-w64-mingw32/include/c++/16.2.1/algorithm \
   /usr/x86_64-w64-mingw32/include/c++/16.2.1/array \
   /usr/x86_64-w64-mingw32/include/c++/16.2.1/atomic \
@@ -1296,6 +1413,10 @@ CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj: /media/Backup/C_Projects/BCDScr
   /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/messages_members.h \
   /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/os_defines.h \
   /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/time_members.h \
+  /usr/x86_64-w64-mingw32/include/concurrencysal.h \
+  /usr/x86_64-w64-mingw32/include/consoleapi.h \
+  /usr/x86_64-w64-mingw32/include/consoleapi2.h \
+  /usr/x86_64-w64-mingw32/include/consoleapi3.h \
   /usr/x86_64-w64-mingw32/include/corecrt.h \
   /usr/x86_64-w64-mingw32/include/corecrt_startup.h \
   /usr/x86_64-w64-mingw32/include/corecrt_stdio_config.h \
@@ -1304,12 +1425,45 @@ CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj: /media/Backup/C_Projects/BCDScr
   /usr/x86_64-w64-mingw32/include/corecrt_wstdlib.h \
   /usr/x86_64-w64-mingw32/include/crtdefs.h \
   /usr/x86_64-w64-mingw32/include/ctype.h \
+  /usr/x86_64-w64-mingw32/include/datetimeapi.h \
+  /usr/x86_64-w64-mingw32/include/debugapi.h \
+  /usr/x86_64-w64-mingw32/include/driverspecs.h \
+  /usr/x86_64-w64-mingw32/include/errhandlingapi.h \
   /usr/x86_64-w64-mingw32/include/errno.h \
+  /usr/x86_64-w64-mingw32/include/excpt.h \
+  /usr/x86_64-w64-mingw32/include/fibersapi.h \
+  /usr/x86_64-w64-mingw32/include/fileapi.h \
+  /usr/x86_64-w64-mingw32/include/fltwinerror.h \
+  /usr/x86_64-w64-mingw32/include/guiddef.h \
+  /usr/x86_64-w64-mingw32/include/handleapi.h \
+  /usr/x86_64-w64-mingw32/include/heapapi.h \
+  /usr/x86_64-w64-mingw32/include/imm.h \
+  /usr/x86_64-w64-mingw32/include/interlockedapi.h \
+  /usr/x86_64-w64-mingw32/include/ioapiset.h \
+  /usr/x86_64-w64-mingw32/include/jobapi.h \
+  /usr/x86_64-w64-mingw32/include/ktmtypes.h \
+  /usr/x86_64-w64-mingw32/include/libloaderapi.h \
   /usr/x86_64-w64-mingw32/include/limits.h \
   /usr/x86_64-w64-mingw32/include/locale.h \
   /usr/x86_64-w64-mingw32/include/malloc.h \
   /usr/x86_64-w64-mingw32/include/math.h \
+  /usr/x86_64-w64-mingw32/include/mcx.h \
+  /usr/x86_64-w64-mingw32/include/memoryapi.h \
+  /usr/x86_64-w64-mingw32/include/minwinbase.h \
+  /usr/x86_64-w64-mingw32/include/minwindef.h \
+  /usr/x86_64-w64-mingw32/include/namedpipeapi.h \
+  /usr/x86_64-w64-mingw32/include/namespaceapi.h \
+  /usr/x86_64-w64-mingw32/include/poppack.h \
   /usr/x86_64-w64-mingw32/include/process.h \
+  /usr/x86_64-w64-mingw32/include/processenv.h \
+  /usr/x86_64-w64-mingw32/include/processthreadsapi.h \
+  /usr/x86_64-w64-mingw32/include/processtopologyapi.h \
+  /usr/x86_64-w64-mingw32/include/profileapi.h \
+  /usr/x86_64-w64-mingw32/include/psdk_inc/intrin-impl.h \
+  /usr/x86_64-w64-mingw32/include/pshpack1.h \
+  /usr/x86_64-w64-mingw32/include/pshpack2.h \
+  /usr/x86_64-w64-mingw32/include/pshpack4.h \
+  /usr/x86_64-w64-mingw32/include/pshpack8.h \
   /usr/x86_64-w64-mingw32/include/pthread.h \
   /usr/x86_64-w64-mingw32/include/pthread_compat.h \
   /usr/x86_64-w64-mingw32/include/pthread_signal.h \
@@ -1318,8 +1472,11 @@ CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj: /media/Backup/C_Projects/BCDScr
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/QByteArray \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/QDir \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/QFile \
+  /usr/x86_64-w64-mingw32/include/qt6/QtCore/QHash \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/QProcess \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/QString \
+  /usr/x86_64-w64-mingw32/include/qt6/QtCore/QStringList \
+  /usr/x86_64-w64-mingw32/include/qt6/QtCore/QVector \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/q17memory.h \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/q20bit.h \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/q20functional.h \
@@ -1450,30 +1607,67 @@ CMakeFiles/BCDScribe.dir/bcd_win32_hive.cpp.obj: /media/Backup/C_Projects/BCDScr
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/qutf8stringview.h \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/qvariant.h \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/qvarlengtharray.h \
+  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qvector.h \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/qversiontagging.h \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/qxptype_traits.h \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/qyieldcpu.h \
+  /usr/x86_64-w64-mingw32/include/realtimeapiset.h \
+  /usr/x86_64-w64-mingw32/include/reason.h \
+  /usr/x86_64-w64-mingw32/include/sal.h \
   /usr/x86_64-w64-mingw32/include/sched.h \
+  /usr/x86_64-w64-mingw32/include/sdkddkver.h \
   /usr/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
   /usr/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
+  /usr/x86_64-w64-mingw32/include/sec_api/stralign_s.h \
   /usr/x86_64-w64-mingw32/include/sec_api/string_s.h \
   /usr/x86_64-w64-mingw32/include/sec_api/sys/timeb_s.h \
   /usr/x86_64-w64-mingw32/include/sec_api/wchar_s.h \
   /usr/x86_64-w64-mingw32/include/sec_api/wconio_s.h \
+  /usr/x86_64-w64-mingw32/include/securityappcontainer.h \
+  /usr/x86_64-w64-mingw32/include/securitybaseapi.h \
   /usr/x86_64-w64-mingw32/include/signal.h \
+  /usr/x86_64-w64-mingw32/include/specstrings.h \
   /usr/x86_64-w64-mingw32/include/stdarg.h \
   /usr/x86_64-w64-mingw32/include/stddef.h \
   /usr/x86_64-w64-mingw32/include/stdint.h \
   /usr/x86_64-w64-mingw32/include/stdio.h \
   /usr/x86_64-w64-mingw32/include/stdlib.h \
+  /usr/x86_64-w64-mingw32/include/stralign.h \
   /usr/x86_64-w64-mingw32/include/string.h \
+  /usr/x86_64-w64-mingw32/include/stringapiset.h \
   /usr/x86_64-w64-mingw32/include/swprintf.inl \
+  /usr/x86_64-w64-mingw32/include/synchapi.h \
   /usr/x86_64-w64-mingw32/include/sys/timeb.h \
   /usr/x86_64-w64-mingw32/include/sys/types.h \
+  /usr/x86_64-w64-mingw32/include/sysinfoapi.h \
+  /usr/x86_64-w64-mingw32/include/systemtopologyapi.h \
+  /usr/x86_64-w64-mingw32/include/threadpoolapiset.h \
+  /usr/x86_64-w64-mingw32/include/threadpoollegacyapiset.h \
   /usr/x86_64-w64-mingw32/include/time.h \
+  /usr/x86_64-w64-mingw32/include/timezoneapi.h \
+  /usr/x86_64-w64-mingw32/include/tvout.h \
+  /usr/x86_64-w64-mingw32/include/utilapiset.h \
   /usr/x86_64-w64-mingw32/include/vadefs.h \
+  /usr/x86_64-w64-mingw32/include/virtdisk.h \
   /usr/x86_64-w64-mingw32/include/wchar.h \
-  /usr/x86_64-w64-mingw32/include/wctype.h
+  /usr/x86_64-w64-mingw32/include/wctype.h \
+  /usr/x86_64-w64-mingw32/include/winapifamily.h \
+  /usr/x86_64-w64-mingw32/include/winbase.h \
+  /usr/x86_64-w64-mingw32/include/wincon.h \
+  /usr/x86_64-w64-mingw32/include/wincontypes.h \
+  /usr/x86_64-w64-mingw32/include/windef.h \
+  /usr/x86_64-w64-mingw32/include/windows.h \
+  /usr/x86_64-w64-mingw32/include/winerror.h \
+  /usr/x86_64-w64-mingw32/include/wingdi.h \
+  /usr/x86_64-w64-mingw32/include/winnetwk.h \
+  /usr/x86_64-w64-mingw32/include/winnls.h \
+  /usr/x86_64-w64-mingw32/include/winnt.h \
+  /usr/x86_64-w64-mingw32/include/winreg.h \
+  /usr/x86_64-w64-mingw32/include/winsvc.h \
+  /usr/x86_64-w64-mingw32/include/winuser.h \
+  /usr/x86_64-w64-mingw32/include/winver.h \
+  /usr/x86_64-w64-mingw32/include/wnnc.h \
+  /usr/x86_64-w64-mingw32/include/wow64apiset.h
 
 CMakeFiles/BCDScribe.dir/bcddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/bcddevice.cpp \
   /media/Backup/C_Projects/BCDScribe/bcddevice.h \
@@ -3784,8 +3978,6 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qrubberband.h:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qlistwidget.h:
-
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qlistview.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qlayoutitem.h:
@@ -3796,8 +3988,6 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qgridlayout.h:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qformlayout.h:
-
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qboxlayout.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qabstractspinbox.h:
@@ -3805,10 +3995,6 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QTextBrowser:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QTableWidgetItem:
-
-/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QTableWidget:
-
-/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QStyleFactory:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qcompleter.h:
 
@@ -3822,8 +4008,6 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QFormLayout:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QFileDialog:
-
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QDialogButtonBox:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QDialog:
@@ -3831,8 +4015,6 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QCompleter:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QComboBox:
-
-/usr/x86_64-w64-mingw32/include/qt6/QtGui/qvectornd.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/qvalidator.h:
 
@@ -3850,8 +4032,6 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/QKeySequence:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtGui/QFont:
-
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/QFileSystemModel:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/QClipboard:
@@ -3865,8 +4045,6 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcborvalue.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QSizeF:
-
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/QSignalBlocker:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QRegularExpression:
 
@@ -3892,10 +4070,6 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtyperevision.h:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/QStringList:
-
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/QStandardPaths:
-
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QSettings:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qnativeinterface.h:
@@ -3910,8 +4084,6 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qabstracteventdispatcher.h:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/QTextStream:
-
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QSaveFile:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QFileInfo:
@@ -3919,6 +4091,42 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/quuid.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QUuid:
+
+/usr/x86_64-w64-mingw32/include/wnnc.h:
+
+/usr/x86_64-w64-mingw32/include/winver.h:
+
+/usr/x86_64-w64-mingw32/include/winuser.h:
+
+/usr/x86_64-w64-mingw32/include/winsvc.h:
+
+/usr/x86_64-w64-mingw32/include/winnetwk.h:
+
+/usr/x86_64-w64-mingw32/include/wingdi.h:
+
+/usr/x86_64-w64-mingw32/include/winerror.h:
+
+/usr/x86_64-w64-mingw32/include/winbase.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/QTextStream:
+
+/usr/x86_64-w64-mingw32/include/virtdisk.h:
+
+/usr/x86_64-w64-mingw32/include/utilapiset.h:
+
+/usr/x86_64-w64-mingw32/include/sysinfoapi.h:
+
+/usr/x86_64-w64-mingw32/include/synchapi.h:
+
+/usr/x86_64-w64-mingw32/include/stringapiset.h:
+
+/usr/x86_64-w64-mingw32/include/securitybaseapi.h:
+
+/usr/x86_64-w64-mingw32/include/sec_api/stralign_s.h:
+
+/usr/x86_64-w64-mingw32/include/sal.h:
+
+/usr/x86_64-w64-mingw32/include/realtimeapiset.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qprocess.h:
 
@@ -3932,19 +4140,61 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qfile.h:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/qdir.h:
-
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qslider.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qdatetime.h:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/qcalendar.h:
-
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/QProcess:
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/QStringList:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QFile:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QDir:
+
+/usr/x86_64-w64-mingw32/include/pshpack2.h:
+
+/usr/x86_64-w64-mingw32/include/poppack.h:
+
+/usr/x86_64-w64-mingw32/include/minwinbase.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtGui/QFont:
+
+/usr/x86_64-w64-mingw32/include/mcx.h:
+
+/usr/x86_64-w64-mingw32/include/sdkddkver.h:
+
+/usr/x86_64-w64-mingw32/include/ktmtypes.h:
+
+/usr/x86_64-w64-mingw32/include/jobapi.h:
+
+/usr/x86_64-w64-mingw32/include/ioapiset.h:
+
+/usr/x86_64-w64-mingw32/include/imm.h:
+
+/usr/x86_64-w64-mingw32/include/handleapi.h:
+
+/usr/x86_64-w64-mingw32/include/fltwinerror.h:
+
+/usr/x86_64-w64-mingw32/include/fileapi.h:
+
+/usr/x86_64-w64-mingw32/include/securityappcontainer.h:
+
+/usr/x86_64-w64-mingw32/include/fibersapi.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QTableWidget:
+
+/usr/x86_64-w64-mingw32/include/excpt.h:
+
+/usr/x86_64-w64-mingw32/include/errhandlingapi.h:
+
+/usr/x86_64-w64-mingw32/include/driverspecs.h:
+
+/usr/x86_64-w64-mingw32/include/debugapi.h:
+
+/usr/x86_64-w64-mingw32/include/datetimeapi.h:
+
+/usr/x86_64-w64-mingw32/include/consoleapi3.h:
+
+/usr/x86_64-w64-mingw32/include/concurrencysal.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/time_members.h:
 
@@ -3962,6 +4212,8 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qabstractitemview.h:
 
+/usr/x86_64-w64-mingw32/include/profileapi.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/cwctype:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/quoted_string.h:
@@ -3978,11 +4230,175 @@ CMakeFiles/BCDScribe.dir/vhddevice.cpp.obj: /media/Backup/C_Projects/BCDScribe/v
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/basic_ios.tcc:
 
+/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qformlayout.h:
+
+/usr/x86_64-w64-mingw32/include/bemapiset.h:
+
+/usr/x86_64-w64-mingw32/include/reason.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xopintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xmmintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/x86intrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/vpclmulqdqintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/usermsrintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/uintrintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/tmmintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/tbmintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/sha512intrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/rdseedintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mwaitxintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mwaitintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mmintrin.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/QProcess:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mm3dnow.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/lzcntintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/lwpintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/keylockerintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/hresetintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/gfniintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/fma4intrin.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qlistwidget.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/f16cintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/enqcmdintrin.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtGui/qvectornd.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/clzerointrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/clflushoptintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/cldemoteintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/cetintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/bmi2intrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/clwbintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxneconvertintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxintrin.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QFileDialog:
+
+/usr/x86_64-w64-mingw32/include/winapifamily.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxifmaintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vp2intersectvlintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vnnivlintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vnniintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vlintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vbmivlintrin.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/QSignalBlocker:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vbmiintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vbmi2vlintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512ifmavlintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512fp16vlintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512fp16intrin.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/QStandardPaths:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vpopcntdqintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512fintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512dqintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512cdintrin.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QStyleFactory:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bwintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bmmvlintrin.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/qdir.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vlbwintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bmmintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bitalgvlintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bf16intrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx2intrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2satcvtintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2minmaxintrin.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/qcalendar.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2mediaintrin.h:
+
+/usr/x86_64-w64-mingw32/include/namedpipeapi.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2copyintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxtileintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxtf32intrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxint8intrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bitalgintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxfp8intrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxfp16intrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/ammintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/adxintrin.h:
+
+/usr/x86_64-w64-mingw32/include/apisetcconv.h:
+
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtmocconstants.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/q20algorithm.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/pstl/glue_memory_defs.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vp2intersectintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/limits.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxmovrsintrin.h:
 
 BCDScribe_autogen/mocs_compilation.cpp:
 
@@ -3998,15 +4414,23 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake:
 
+/usr/x86_64-w64-mingw32/include/psdk_inc/intrin-impl.h:
+
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6WidgetsTargets-none.cmake:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6WidgetsConfigVersion.cmake:
 
+/usr/x86_64-w64-mingw32/include/guiddef.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxvnniint8intrin.h:
+
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6WidgetsAdditionalTargetInfo.cmake:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6QModernWindowsStylePluginTargets-none.cmake:
+
+/usr/x86_64-w64-mingw32/include/interlockedapi.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6QModernWindowsStylePluginConfig.cmake:
 
@@ -4030,6 +4454,8 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginAdditionalTargetInfo.cmake:
 
+/usr/x86_64-w64-mingw32/include/heapapi.h:
+
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets.cmake:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets-none.cmake:
@@ -4042,6 +4468,8 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QJpegPluginTargets-none.cmake:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xtestintrin.h:
+
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QJpegPluginConfig.cmake:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QJpegPluginAdditionalTargetInfo.cmake:
@@ -4053,6 +4481,8 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qabstractscrollarea.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QICOPluginConfig.cmake:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxavx512intrin.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QICOPluginAdditionalTargetInfo.cmake:
 
@@ -4072,6 +4502,10 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qtextedit.h:
 
+/usr/x86_64-w64-mingw32/include/threadpoolapiset.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/pkuintrin.h:
+
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiTargets-none.cmake:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiPlugins.cmake:
@@ -4084,7 +4518,11 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateVersionlessAliasTargets.cmake:
 
+/usr/x86_64-w64-mingw32/include/namespaceapi.h:
+
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTargets-none.cmake:
+
+/usr/x86_64-w64-mingw32/include/processtopologyapi.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateMacros.cmake:
 
@@ -4128,15 +4566,17 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicSbomLicenseHelpers.cmake:
 
-/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicSbomHelpers.cmake:
-
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/beta_function.tcc:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qjsondocument.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/streambuf:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/sgxintrin.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/stdlib.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xsaveintrin.h:
 
 /usr/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargets-relwithdebinfo.cmake:
 
@@ -4154,6 +4594,12 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake:
 
+/usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/hypergeometric.tcc:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/qcompare_impl.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtGui/qpaintdevice.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/pstl/glue_numeric_defs.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake:
@@ -4169,6 +4615,8 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qtwidgets-config.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/tuple:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/wmmintrin.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qset.h:
 
@@ -4208,15 +4656,23 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/q20functional.h:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/smmintrin.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_vector.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qstyleoption.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/rtmintrin.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcompare.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qvector.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/qkeysequence.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xsaveoptintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/x86gprintrin.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_uninitialized.h:
 
@@ -4230,15 +4686,25 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QStyle:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vbmi2intrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2bf16intrin.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/cwchar:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qatomic.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/qpixmap.h:
 
+/usr/x86_64-w64-mingw32/include/minwindef.h:
+
+/usr/x86_64-w64-mingw32/include/memoryapi.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/iterator:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QTabWidget:
+
+/usr/x86_64-w64-mingw32/include/tvout.h:
 
 /usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:
 
@@ -4262,11 +4728,15 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qcombobox.h:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xsavesintrin.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_function.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_algo.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qfiledialog.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/wbnoinvdintrin.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_multimap.h:
 
@@ -4287,6 +4757,8 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/modified_bessel_func.tcc:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/shared_ptr_base.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/sm4intrin.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/requires_hosted.h:
 
@@ -4370,21 +4842,17 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/uses_allocator_args.h:
 
-/usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/enable_special_members.h:
-
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/QObject:
-
-/media/Backup/C_Projects/BCDScribe/mainwindow.cpp:
-
-/usr/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake:
-
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ptr_traits.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qexceptionhandling.h:
 
 /usr/x86_64-w64-mingw32/include/sec_api/string_s.h:
 
+/usr/x86_64-w64-mingw32/include/consoleapi.h:
+
 /usr/x86_64-w64-mingw32/include/stdarg.h:
+
+/usr/x86_64-w64-mingw32/include/pshpack1.h:
 
 /usr/share/cmake/Modules/CMakeCXXInformation.cmake:
 
@@ -4392,13 +4860,11 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_tempbuf.h:
 
-/media/Backup/C_Projects/BCDScribe/console.h:
+/usr/x86_64-w64-mingw32/include/consoleapi2.h:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/qabstractitemmodel.h:
+/usr/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/qlibraryinfo.h:
-
-/usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxbf16intrin.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/gamma.tcc:
 
@@ -4430,11 +4896,15 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ostream_insert.h:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxvnniintrin.h:
+
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qstringlist.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/QShortcut:
 
 /usr/lib/cmake/Qt6CoreTools/Qt6CoreToolsVersionlessTargets.cmake:
+
+/usr/x86_64-w64-mingw32/include/pshpack4.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/unordered_map.h:
 
@@ -4443,6 +4913,8 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtaggedpointer.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/alloc_traits.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/pmmintrin.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QWindowsIntegrationPluginTargetsPrecheck.cmake:
 
@@ -4457,6 +4929,8 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/q20memory.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qkeysequenceedit.h:
+
+/usr/x86_64-w64-mingw32/include/winnt.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6GuiConfigVersion.cmake:
 
@@ -4494,7 +4968,13 @@ BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qbindingstorage.h:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/amxcomplexintrin.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/exception:
+
+/usr/x86_64-w64-mingw32/include/wincontypes.h:
+
+/usr/x86_64-w64-mingw32/include/apiset.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/std_function.h:
 
@@ -4506,11 +4986,33 @@ BCDScribe_autogen/moc_predefs.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/version:
 
+/usr/x86_64-w64-mingw32/include/winreg.h:
+
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qconstructormacros.h:
 
 /media/Backup/C_Projects/BCDScribe/bcddevice.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/q20iterator.h:
+
+/usr/x86_64-w64-mingw32/include/processenv.h:
+
+/media/Backup/C_Projects/BCDScribe/console.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/qabstractitemmodel.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/qlibraryinfo.h:
+
+/usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:
+
+/usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/enable_special_members.h:
+
+/usr/x86_64-w64-mingw32/include/qt6/QtCore/QObject:
+
+/media/Backup/C_Projects/BCDScribe/mainwindow.cpp:
+
+/usr/x86_64-w64-mingw32/include/windows.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/vaesintrin.h:
 
 /usr/x86_64-w64-mingw32/include/_mingw_stat64.h:
 
@@ -4538,6 +5040,8 @@ BCDScribe_autogen/moc_predefs.h:
 
 /usr/share/cmake/Modules/CheckIncludeFileCXX.cmake:
 
+/usr/x86_64-w64-mingw32/include/threadpoollegacyapiset.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/move.h:
 
 /usr/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake:
@@ -4556,6 +5060,8 @@ BCDScribe_autogen/moc_predefs.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/QPalette:
 
+/usr/x86_64-w64-mingw32/include/libloaderapi.h:
+
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Dependencies.cmake:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QJsonArray:
@@ -4572,13 +5078,13 @@ BCDScribe_autogen/moc_predefs.h:
 
 /usr/x86_64-w64-mingw32/include/pthread_unistd.h:
 
+/usr/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets-relwithdebinfo.cmake:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/exp_integral.tcc:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstdio:
 
 /usr/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake:
-
-/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/limits.h:
 
 /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsConfigVersion.cmake:
 
@@ -4590,9 +5096,15 @@ BCDScribe_autogen/moc_predefs.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/algorithmfwd.h:
 
+/usr/x86_64-w64-mingw32/include/processthreadsapi.h:
+
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtresource.h:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/popcntintrin.h:
+
 CMakeFiles/4.5.2/CMakeCXXCompiler.cmake:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/prfchwintrin.h:
 
 /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake:
 
@@ -4600,9 +5112,9 @@ CMakeFiles/4.5.2/CMakeCXXCompiler.cmake:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qarraydatapointer.h:
 
-/media/Backup/C_Projects/BCDScribe/resources.qrc:
+/usr/x86_64-w64-mingw32/include/timezoneapi.h:
 
-/usr/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets-relwithdebinfo.cmake:
+/media/Backup/C_Projects/BCDScribe/resources.qrc:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qsystemdetection.h:
 
@@ -4612,11 +5124,17 @@ CMakeFiles/4.5.2/CMakeCXXCompiler.cmake:
 
 /usr/lib/cmake/Qt6CoreTools/Qt6CoreToolsAdditionalTargetInfo.cmake:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/movdirintrin.h:
+
 /usr/share/cmake/Modules/Compiler/GNU.cmake:
 
 /usr/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/ctime:
+
+/usr/x86_64-w64-mingw32/include/winnls.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/cmpccxaddintrin.h:
 
 /usr/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargetsPrecheck.cmake:
 
@@ -4653,6 +5171,8 @@ CMakeFiles/4.5.2/CMakeSystem.cmake:
 /media/Backup/C_Projects/BCDScribe/main.cpp:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QJsonObject:
+
+/usr/x86_64-w64-mingw32/include/wincon.h:
 
 /usr/share/cmake/Modules/Platform/WindowsPaths.cmake:
 
@@ -4692,11 +5212,15 @@ CMakeFiles/4.5.2/CMakeSystem.cmake:
 
 /usr/share/cmake/Modules/CTest.cmake:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vpopcntdqvlintrin.h:
+
 /usr/share/cmake/Modules/CTestUseLaunchers.cmake:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/cassert:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6ConfigExtras.cmake:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/prfchiintrin.h:
 
 /usr/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake:
 
@@ -4715,6 +5239,8 @@ CMakeFiles/4.5.2/CMakeSystem.cmake:
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qtablewidget.h:
 
 /usr/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake:
+
+/usr/x86_64-w64-mingw32/include/systemtopologyapi.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qswap.h:
 
@@ -4772,6 +5298,10 @@ CMakeFiles/4.5.2/CMakeSystem.cmake:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QHBoxLayout:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/emmintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512ifmaintrin.h:
+
 /usr/share/cmake/Modules/Linker/GNU-CXX.cmake:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/unordered_set:
@@ -4779,6 +5309,8 @@ CMakeFiles/4.5.2/CMakeSystem.cmake:
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcompilerdetection.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/qwindowdefs.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/bmiintrin.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicSbomGenerationCycloneDXHelpers.cmake:
 
@@ -4791,6 +5323,8 @@ CMakeFiles/4.5.2/CMakeSystem.cmake:
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_algobase.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qpoint.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512bf16vlintrin.h:
 
 /usr/x86_64-w64-mingw32/include/_mingw_off_t.h:
 
@@ -4876,6 +5410,8 @@ BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/QTreeWidgetItem:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx10_2convertintrin.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/functexcept.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/shared_ptr_atomic.h:
@@ -4887,6 +5423,8 @@ BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp:
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_heap.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/node_handle.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/ia32intrin.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtversionchecks.h:
 
@@ -4918,11 +5456,9 @@ BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qyieldcpu.h:
 
-/usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/hypergeometric.tcc:
+/usr/x86_64-w64-mingw32/include/windef.h:
 
-/usr/x86_64-w64-mingw32/include/qt6/QtCore/qcompare_impl.h:
-
-/usr/x86_64-w64-mingw32/include/qt6/QtGui/qpaintdevice.h:
+/usr/x86_64-w64-mingw32/include/_mingw_unicode.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/exception.h:
 
@@ -4954,6 +5490,8 @@ BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/variant:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avxvnniint16intrin.h:
+
 /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mm_malloc.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/vector:
@@ -4965,6 +5503,8 @@ BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp:
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/system_error:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/atomic_word.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/pconfigintrin.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++allocator.h:
 
@@ -4987,6 +5527,8 @@ BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp:
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/error_constants.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/QList:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/xsavecintrin.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6/Qt6Config.cmake:
 
@@ -5018,13 +5560,21 @@ BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp:
 
 /usr/x86_64-w64-mingw32/include/crtdefs.h:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/shaintrin.h:
+
 /usr/x86_64-w64-mingw32/include/locale.h:
 
+/usr/x86_64-w64-mingw32/include/stralign.h:
+
 /usr/x86_64-w64-mingw32/include/math.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/avx512vldqintrin.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Core/Qt6CoreTargets-none.cmake:
 
 /usr/x86_64-w64-mingw32/include/pthread.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/waitpkgintrin.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qobject.h:
 
@@ -5064,6 +5614,8 @@ BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/qfont.h:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/serializeintrin.h:
+
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/q23utility.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qalgorithms.h:
@@ -5094,6 +5646,8 @@ BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qbitarray.h:
 
+/usr/x86_64-w64-mingw32/include/specstrings.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stdexcept_except.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qdarwinhelpers.h:
@@ -5116,6 +5670,8 @@ CMakeFiles/4.5.2/CMakeRCCompiler.cmake:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qbytearraylist.h:
 
+/usr/x86_64-w64-mingw32/include/basetsd.h:
+
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qbytearrayview.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qchar.h:
@@ -5127,6 +5683,8 @@ CMakeFiles/4.5.2/CMakeRCCompiler.cmake:
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qconfig.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcontainerfwd.h:
+
+/usr/x86_64-w64-mingw32/include/wow64apiset.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QWindowsIntegrationPluginAdditionalTargetInfo.cmake:
 
@@ -5222,6 +5780,8 @@ CMakeFiles/4.5.2/CMakeRCCompiler.cmake:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qnumeric.h:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/fxsrintrin.h:
+
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_pair.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qobjectdefs.h:
@@ -5298,15 +5858,23 @@ CMakeFiles/4.5.2/CMakeRCCompiler.cmake:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtdeprecationmarkers.h:
 
+/usr/x86_64-w64-mingw32/include/pshpack8.h:
+
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtextstream.h:
 
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/tsxldtrkintrin.h:
+
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qttranslation.h:
+
+/usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicSbomHelpers.cmake:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6Gui/Qt6QJpegPluginTargetsPrecheck.cmake:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtversion.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qvarlengtharray.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/movrsintrin.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtCore/qversiontagging.h:
 
@@ -5341,6 +5909,8 @@ CMakeFiles/4.5.2/CMakeRCCompiler.cmake:
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/qpen.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/qrgb.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/fmaintrin.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtGui/qrgba64.h:
 
@@ -5377,6 +5947,10 @@ CMakeFiles/4.5.2/CMakeRCCompiler.cmake:
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qpushbutton.h:
 
 /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qtabwidget.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/raointintrin.h:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/immintrin.h:
 
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstddef:
 
@@ -5431,6 +6005,8 @@ CMakeFiles/4.5.2/CMakeRCCompiler.cmake:
 /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstdlib:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtInstallPaths.cmake:
+
+/usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/sm3intrin.h:
 
 /usr/x86_64-w64-mingw32/lib/cmake/Qt6/QtPublicCMakeVersionHelpers.cmake:
 

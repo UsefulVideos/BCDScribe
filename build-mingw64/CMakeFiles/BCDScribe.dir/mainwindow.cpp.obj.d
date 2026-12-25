@@ -6,14 +6,14 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qtwidgetsglobal.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtGui/qtguiglobal.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qglobal.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/type_traits \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++config.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/os_defines.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/cpu_defines.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/pstl/pstl_config.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/version.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstddef \
- /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stddef.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/type_traits \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++config.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/os_defines.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/cpu_defines.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/pstl/pstl_config.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/version.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/cstddef \
+ /usr/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stddef.h \
  /usr/x86_64-w64-mingw32/include/stddef.h \
  /usr/x86_64-w64-mingw32/include/crtdefs.h \
  /usr/x86_64-w64-mingw32/include/corecrt.h \
@@ -21,33 +21,33 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/_mingw_mac.h \
  /usr/x86_64-w64-mingw32/include/_mingw_secapi.h \
  /usr/x86_64-w64-mingw32/include/vadefs.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/utility \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_relops.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_pair.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/move.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/utility.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/initializer_list \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstdint \
- /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdint.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/utility \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_relops.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_pair.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/move.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/utility.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/initializer_list \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/cstdint \
+ /usr/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdint.h \
  /usr/x86_64-w64-mingw32/include/stdint.h \
  /usr/x86_64-w64-mingw32/include/assert.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/stdlib.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstdlib \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/stdlib.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/cstdlib \
  /usr/x86_64-w64-mingw32/include/stdlib.h \
  /usr/x86_64-w64-mingw32/include/corecrt_wstdlib.h \
- /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/limits.h \
- /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/syslimits.h \
+ /usr/lib/gcc/x86_64-w64-mingw32/16.2.0/include/limits.h \
+ /usr/lib/gcc/x86_64-w64-mingw32/16.2.0/include/syslimits.h \
  /usr/x86_64-w64-mingw32/include/limits.h \
  /usr/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
  /usr/x86_64-w64-mingw32/include/malloc.h \
- /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mm_malloc.h \
+ /usr/lib/gcc/x86_64-w64-mingw32/16.2.0/include/mm_malloc.h \
  /usr/x86_64-w64-mingw32/include/errno.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/std_abs.h \
- /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdbool.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/std_abs.h \
+ /usr/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdbool.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtcoreglobal.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtversionchecks.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtconfiginclude.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/version \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/version \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qconfig.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtcore-config.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtconfigmacros.h \
@@ -65,92 +65,92 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtversion.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtypeinfo.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcontainerfwd.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/limits \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/limits \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qsysinfo.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qlogging.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qflags.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcompare_impl.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/algorithm \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_algobase.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/cpp_type_traits.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/type_traits.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/numeric_traits.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_iterator_base_types.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_iterator_base_funcs.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/concept_check.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/debug/assertions.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_iterator.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ptr_traits.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/debug/debug.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/predefined_ops.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_function.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/backward/binders.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bit \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/concepts \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_algo.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/algorithmfwd.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_heap.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/uniform_int_dist.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_tempbuf.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/new \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/exception.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/new_except.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/exception_defines.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_construct.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/pstl/glue_algorithm_defs.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/pstl/execution_defs.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/algorithm \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_algobase.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/cpp_type_traits.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/ext/type_traits.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/ext/numeric_traits.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_iterator_base_types.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_iterator_base_funcs.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/concept_check.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/debug/assertions.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_iterator.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/ptr_traits.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/debug/debug.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/predefined_ops.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_function.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/backward/binders.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bit \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/concepts \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_algo.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/algorithmfwd.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_heap.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/uniform_int_dist.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_tempbuf.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/new \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/exception.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/new_except.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/exception_defines.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_construct.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/pstl/glue_algorithm_defs.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/pstl/execution_defs.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qatomic.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qbasicatomic.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qatomic_cxx11.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qgenericatomic.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qyieldcpu.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/atomic \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/atomic_base.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/atomic_lockfree_defines.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/atomic \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/atomic_base.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/atomic_lockfree_defines.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qconstructormacros.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qdarwinhelpers.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qexceptionhandling.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qforeach.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qttypetraits.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/optional \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/exception \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/exception_ptr.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/cxxabi_init_exception.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/typeinfo \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/hash_bytes.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/nested_exception.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/enable_special_members.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/functional_hash.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tuple \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/uses_allocator.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/invoke.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/variant \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/monostate.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/parse_numbers.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/aligned_buffer.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/optional \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/exception \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/exception_ptr.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/cxxabi_init_exception.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/typeinfo \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/hash_bytes.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/nested_exception.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/enable_special_members.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/functional_hash.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tuple \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/uses_allocator.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/invoke.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/variant \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/monostate.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/parse_numbers.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/ext/aligned_buffer.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qfunctionpointer.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qglobalstatic.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qmalloc.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qminmax.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qnumeric.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/cmath \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/requires_hosted.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/cmath \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/requires_hosted.h \
  /usr/x86_64-w64-mingw32/include/math.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/specfun.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stdexcept_throw.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stdexcept_throwfwd.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/gamma.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/special_function_util.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/bessel_function.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/beta_function.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/ell_integral.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/exp_integral.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/hypergeometric.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/legendre_function.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/modified_bessel_func.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/poly_hermite.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/poly_laguerre.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/riemann_zeta.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/specfun.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stdexcept_throw.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stdexcept_throwfwd.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/gamma.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/special_function_util.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/bessel_function.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/beta_function.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/ell_integral.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/exp_integral.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/hypergeometric.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/legendre_function.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/modified_bessel_func.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/poly_hermite.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/poly_laguerre.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/tr1/riemann_zeta.tcc \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/q20type_traits.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qoverload.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qswap.h \
@@ -169,45 +169,45 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcompare.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qstdlibdetection.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcomparehelpers.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/functional \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/refwrap.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/std_function.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/functexcept.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/unordered_map \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/unordered_map.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/hashtable.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/hashtable_policy.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/alloc_traits.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/alloc_traits.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/memoryfwd.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/allocator.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++allocator.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/new_allocator.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/new_throw.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/node_handle.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/range_access.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/erase_if.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/memory_resource.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/uses_allocator_args.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/vector \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_uninitialized.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_vector.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_bvector.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/vector.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/array \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/compare \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/functional \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/refwrap.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/std_function.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/functexcept.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/unordered_map \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/unordered_map.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/hashtable.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/hashtable_policy.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/ext/alloc_traits.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/alloc_traits.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/memoryfwd.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/allocator.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++allocator.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/new_allocator.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/new_throw.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/node_handle.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/range_access.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/erase_if.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/memory_resource.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/uses_allocator_args.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/vector \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_uninitialized.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_vector.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_bvector.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/vector.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/array \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/compare \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtmetamacros.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qobjectdefs_impl.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qfunctionaltools_impl.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/memory \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_raw_storage_iter.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/align.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/unique_ptr.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/shared_ptr.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/iosfwd \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stringfwd.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/postypes.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/cwchar \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/memory \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_raw_storage_iter.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/align.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/unique_ptr.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/shared_ptr.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/iosfwd \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stringfwd.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/postypes.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/cwchar \
  /usr/x86_64-w64-mingw32/include/wchar.h \
  /usr/x86_64-w64-mingw32/include/corecrt_stdio_config.h \
  /usr/x86_64-w64-mingw32/include/corecrt_wconio.h \
@@ -217,11 +217,11 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/_mingw_stat64.h \
  /usr/x86_64-w64-mingw32/include/swprintf.inl \
  /usr/x86_64-w64-mingw32/include/sec_api/wchar_s.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/shared_ptr_base.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/allocated_ptr.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/atomicity.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/gthr.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/gthr-default.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/shared_ptr_base.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/allocated_ptr.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/ext/atomicity.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/gthr.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/gthr-default.h \
  /usr/x86_64-w64-mingw32/include/pthread.h \
  /usr/x86_64-w64-mingw32/include/sys/types.h \
  /usr/x86_64-w64-mingw32/include/process.h \
@@ -236,11 +236,11 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/pthread_compat.h \
  /usr/x86_64-w64-mingw32/include/sched.h \
  /usr/x86_64-w64-mingw32/include/pthread_unistd.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/atomic_word.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/concurrence.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/shared_ptr_atomic.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/backward/auto_ptr.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/pstl/glue_memory_defs.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/atomic_word.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/ext/concurrence.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/shared_ptr_atomic.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/backward/auto_ptr.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/pstl/glue_memory_defs.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtGui/qwindowdefs_win.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qobject.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qstring.h \
@@ -256,44 +256,44 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcontainertools_impl.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qxptype_traits.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/q23type_traits.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstring \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/iterator \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stream_iterator.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/streambuf_iterator.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/streambuf \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/localefwd.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++locale.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/clocale \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/cstring \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/iterator \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stream_iterator.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/streambuf_iterator.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/streambuf \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/localefwd.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++locale.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/clocale \
  /usr/x86_64-w64-mingw32/include/locale.h \
  /usr/x86_64-w64-mingw32/include/stdio.h \
  /usr/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/cctype \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/cctype \
  /usr/x86_64-w64-mingw32/include/ctype.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ios_base.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/locale_classes.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/string \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/char_traits.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ostream_insert.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/cxxabi_forced.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/basic_string.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/string_view \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/string_view.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/string_conversions.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstdio \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/cerrno \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/charconv.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/basic_string.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/locale_classes.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/system_error \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/error_constants.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/stdexcept \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stdexcept_except.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/streambuf.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/ios_base.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/locale_classes.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/string \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/char_traits.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/ostream_insert.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/cxxabi_forced.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/basic_string.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/string_view \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/string_view.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/ext/string_conversions.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/cstdio \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/cerrno \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/charconv.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/basic_string.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/locale_classes.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/system_error \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/error_constants.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/stdexcept \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stdexcept_except.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/streambuf.tcc \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/q20functional.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/q20memory.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/q17memory.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qbytearrayalgorithms.h \
- /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdarg.h \
+ /usr/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdarg.h \
  /usr/x86_64-w64-mingw32/include/stdarg.h \
  /usr/x86_64-w64-mingw32/include/_mingw_stdarg.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qbytearrayview.h \
@@ -310,9 +310,9 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qlist.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qhashfunctions.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qbitarray.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/numeric \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_numeric.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/pstl/glue_numeric_defs.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/numeric \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_numeric.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/pstl/glue_numeric_defs.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qiterator.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qscopeguard.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qbytearraylist.h \
@@ -331,19 +331,19 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtaggedpointer.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qmetacontainer.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcontainerinfo.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/list \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_list.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/list.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/map \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_tree.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_map.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_multimap.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/list \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_list.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/list.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/map \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_tree.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_map.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_multimap.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qobject_impl.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qbindingstorage.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/chrono \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/chrono.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/ratio \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/ctime \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/chrono \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/chrono.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/ratio \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/ctime \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qmargins.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcheckedint_impl.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/q23utility.h \
@@ -366,21 +366,21 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/qt6/QtGui/qpolygon.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtGui/qregion.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qspan.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/cassert \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/cassert \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/q20iterator.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qline.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qvariant.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qdebug.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qtextstream.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcontiguouscache.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/climits \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/climits \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qsharedpointer.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qsharedpointer_impl.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/set \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_set.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_multiset.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/unordered_set \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/unordered_set.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/set \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_set.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/stl_multiset.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/unordered_set \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/unordered_set.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qmap.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qshareddata_impl.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qset.h \
@@ -474,38 +474,38 @@ CMakeFiles/BCDScribe.dir/mainwindow.cpp.obj: \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qdir.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qdirlisting.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qfiledevice.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/filesystem \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/fs_fwd.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/fs_path.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/locale \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/locale_facets.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/cwctype \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/filesystem \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/fs_fwd.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/fs_path.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/locale \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/locale_facets.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/cwctype \
  /usr/x86_64-w64-mingw32/include/wctype.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/ctype_base.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/ctype_inline.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/locale_facets.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/locale_facets_nonio.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/time_members.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/messages_members.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/codecvt.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/locale_facets_nonio.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/locale_conv.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/iomanip \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/quoted_string.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/sstream \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/istream \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/ios \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/basic_ios.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/basic_ios.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/ostream \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ostream.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ostream_print.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ostream.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/istream.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/sstream.tcc \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/codecvt \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/fs_dir.h \
- /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/fs_ops.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/ctype_base.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/ctype_inline.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/locale_facets.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/locale_facets_nonio.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/time_members.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/x86_64-w64-mingw32/bits/messages_members.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/codecvt.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/locale_facets_nonio.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/locale_conv.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/iomanip \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/quoted_string.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/sstream \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/istream \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/ios \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/basic_ios.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/basic_ios.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/ostream \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/ostream.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/ostream_print.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/ostream.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/istream.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/sstream.tcc \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/codecvt \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/fs_dir.h \
+ /usr/x86_64-w64-mingw32/include/c++/16.2.0/bits/fs_ops.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qdatetime.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qcalendar.h \
  /usr/x86_64-w64-mingw32/include/qt6/QtCore/qfile.h \

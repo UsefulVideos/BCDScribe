@@ -1,217 +1,18 @@
 /media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/EWIEGA46WW/moc_mainwindow.cpp: /media/Backup/C_Projects/BCDScribe/mainwindow.h \
   /media/Backup/C_Projects/BCDScribe/build-mingw64/BCDScribe_autogen/moc_predefs.h \
   /media/Backup/C_Projects/BCDScribe/bcd_win32_hive.h \
-  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/limits.h \
-  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/mm_malloc.h \
-  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdarg.h \
-  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdbool.h \
-  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stddef.h \
-  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/stdint.h \
-  /usr/lib/gcc/x86_64-w64-mingw32/16.2.1/include/syslimits.h \
   /usr/x86_64-w64-mingw32/include/_mingw.h \
   /usr/x86_64-w64-mingw32/include/_mingw_mac.h \
   /usr/x86_64-w64-mingw32/include/_mingw_off_t.h \
   /usr/x86_64-w64-mingw32/include/_mingw_secapi.h \
-  /usr/x86_64-w64-mingw32/include/_mingw_stat64.h \
   /usr/x86_64-w64-mingw32/include/_mingw_stdarg.h \
-  /usr/x86_64-w64-mingw32/include/_timeval.h \
   /usr/x86_64-w64-mingw32/include/assert.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/algorithm \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/array \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/atomic \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/backward/auto_ptr.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/backward/binders.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bit \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/algorithmfwd.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/align.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/alloc_traits.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/allocated_ptr.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/allocator.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/atomic_base.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/atomic_lockfree_defines.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/basic_string.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/basic_string.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/char_traits.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/charconv.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/chrono.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/concept_check.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/cpp_type_traits.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/cxxabi_forced.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/cxxabi_init_exception.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/enable_special_members.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/erase_if.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/exception.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/exception_defines.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/exception_ptr.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/functexcept.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/functional_hash.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/hash_bytes.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/hashtable.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/hashtable_policy.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/invoke.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ios_base.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/list.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/locale_classes.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/locale_classes.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/localefwd.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/memory_resource.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/memoryfwd.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/move.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/nested_exception.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/new_allocator.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/new_except.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/new_throw.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/node_handle.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ostream_insert.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/parse_numbers.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/postypes.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/predefined_ops.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/ptr_traits.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/range_access.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/refwrap.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/requires_hosted.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/shared_ptr.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/shared_ptr_atomic.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/shared_ptr_base.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/specfun.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/std_abs.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/std_function.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stdexcept_except.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stdexcept_throw.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stdexcept_throwfwd.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_algo.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_algobase.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_bvector.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_construct.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_function.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_heap.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_iterator.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_iterator_base_funcs.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_iterator_base_types.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_list.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_map.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_multimap.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_multiset.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_numeric.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_pair.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_raw_storage_iter.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_relops.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_set.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_tempbuf.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_tree.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_uninitialized.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stl_vector.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stream_iterator.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/streambuf.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/streambuf_iterator.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/string_view.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/stringfwd.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/uniform_int_dist.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/unique_ptr.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/unordered_map.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/unordered_set.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/uses_allocator.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/uses_allocator_args.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/utility.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/vector.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/bits/version.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/cassert \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/cctype \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/cerrno \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/chrono \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/climits \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/clocale \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/cmath \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/compare \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/concepts \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstddef \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstdint \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstdio \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstdlib \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/cstring \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/ctime \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/cwchar \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/debug/assertions.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/debug/debug.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/exception \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/aligned_buffer.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/alloc_traits.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/atomicity.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/concurrence.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/numeric_traits.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/string_conversions.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/ext/type_traits.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/functional \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/initializer_list \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/iosfwd \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/iterator \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/limits \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/list \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/map \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/memory \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/new \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/numeric \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/optional \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/pstl/execution_defs.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/pstl/glue_numeric_defs.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/pstl/pstl_config.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/ratio \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/set \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/stdexcept \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/stdlib.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/streambuf \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/string \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/string_view \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/system_error \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/bessel_function.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/beta_function.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/ell_integral.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/exp_integral.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/gamma.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/hypergeometric.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/legendre_function.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/modified_bessel_func.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/poly_hermite.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/poly_laguerre.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/riemann_zeta.tcc \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tr1/special_function_util.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/tuple \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/type_traits \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/typeinfo \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/unordered_map \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/unordered_set \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/utility \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/variant \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/vector \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/version \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/atomic_word.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++allocator.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++config.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/c++locale.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/cpu_defines.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/error_constants.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/gthr-default.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/gthr.h \
-  /usr/x86_64-w64-mingw32/include/c++/16.2.1/x86_64-w64-mingw32/bits/os_defines.h \
   /usr/x86_64-w64-mingw32/include/corecrt.h \
-  /usr/x86_64-w64-mingw32/include/corecrt_startup.h \
   /usr/x86_64-w64-mingw32/include/corecrt_stdio_config.h \
-  /usr/x86_64-w64-mingw32/include/corecrt_wconio.h \
-  /usr/x86_64-w64-mingw32/include/corecrt_wctype.h \
   /usr/x86_64-w64-mingw32/include/corecrt_wstdlib.h \
   /usr/x86_64-w64-mingw32/include/crtdefs.h \
-  /usr/x86_64-w64-mingw32/include/ctype.h \
-  /usr/x86_64-w64-mingw32/include/errno.h \
   /usr/x86_64-w64-mingw32/include/limits.h \
-  /usr/x86_64-w64-mingw32/include/locale.h \
   /usr/x86_64-w64-mingw32/include/malloc.h \
-  /usr/x86_64-w64-mingw32/include/math.h \
-  /usr/x86_64-w64-mingw32/include/process.h \
-  /usr/x86_64-w64-mingw32/include/pthread.h \
-  /usr/x86_64-w64-mingw32/include/pthread_compat.h \
-  /usr/x86_64-w64-mingw32/include/pthread_signal.h \
-  /usr/x86_64-w64-mingw32/include/pthread_time.h \
-  /usr/x86_64-w64-mingw32/include/pthread_unistd.h \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/QByteArray \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/QHash \
   /usr/x86_64-w64-mingw32/include/qt6/QtCore/QString \
@@ -393,23 +194,13 @@
   /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qtwidgetsexports.h \
   /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qtwidgetsglobal.h \
   /usr/x86_64-w64-mingw32/include/qt6/QtWidgets/qwidget.h \
-  /usr/x86_64-w64-mingw32/include/sched.h \
   /usr/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
   /usr/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
   /usr/x86_64-w64-mingw32/include/sec_api/string_s.h \
-  /usr/x86_64-w64-mingw32/include/sec_api/sys/timeb_s.h \
-  /usr/x86_64-w64-mingw32/include/sec_api/wchar_s.h \
-  /usr/x86_64-w64-mingw32/include/sec_api/wconio_s.h \
-  /usr/x86_64-w64-mingw32/include/signal.h \
   /usr/x86_64-w64-mingw32/include/stdarg.h \
   /usr/x86_64-w64-mingw32/include/stddef.h \
-  /usr/x86_64-w64-mingw32/include/stdint.h \
   /usr/x86_64-w64-mingw32/include/stdio.h \
   /usr/x86_64-w64-mingw32/include/stdlib.h \
   /usr/x86_64-w64-mingw32/include/string.h \
   /usr/x86_64-w64-mingw32/include/swprintf.inl \
-  /usr/x86_64-w64-mingw32/include/sys/timeb.h \
-  /usr/x86_64-w64-mingw32/include/sys/types.h \
-  /usr/x86_64-w64-mingw32/include/time.h \
-  /usr/x86_64-w64-mingw32/include/vadefs.h \
-  /usr/x86_64-w64-mingw32/include/wchar.h
+  /usr/x86_64-w64-mingw32/include/vadefs.h
