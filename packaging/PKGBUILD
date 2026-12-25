@@ -7,7 +7,7 @@ arch=('x86_64')
 url="https://github.com/UsefulVideos/BCDScribe"
 license=('GPL-3.0-or-later')
 depends=('qt6-base' 'qt6-wayland' 'hivex' 'xcb-util-cursor' 'polkit')
-makedepends=('cmake' 'ninja' 'git')
+makedepends=('cmake' 'make' 'git')
 provides=('bcdscribe')
 conflicts=('bcdscribe')
 source=("BCDScribe::git+file:///media/Backup/C_Projects/BCDScribe")
@@ -20,11 +20,11 @@ pkgver() {
 }
 
 build() {
-    cmake -B build -S "$srcdir/BCDScribe" -G Ninja \
+    cmake -B build -S "$srcdir/BCDScribe" -G "Unix Makefiles" \
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DBUILD_TESTING=OFF
-    cmake --build build --target BCDScribe
+    cmake --build build --target BCDScribe -j"$(nproc)"
 }
 
 package() {
