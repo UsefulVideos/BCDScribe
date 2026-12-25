@@ -10,6 +10,7 @@
 #include <QStandardPaths>
 #include <QStyle>
 #include <QStringList>
+#include <algorithm>
 #include "console.h"
 #include "mainwindow.h"
 
@@ -110,6 +111,39 @@ void configureWaylandPortalTheme() {
 #endif
 }
 
+#ifdef Q_OS_LINUX
+QString resolveCurrentExecutable(int argc, char *argv[]) {
+    const QString appImage = qEnvironmentVariable("APPIMAGE").trimmed();
+    if (!appImage.isEmpty())
+        return QDir::cleanPath(appImage);
+
+    const QFileInfo procExe(QStringLiteral("/proc/self/exe"));
+    if (procExe.exists()) {
+        const QString resolved = procExe.canonicalFilePath();
+        if (!resolved.isEmpty())
+            return resolved;
+    }
+
+    if (argc > 0 && argv && argv[0] && *argv[0]) {
+        const QString argv0 = QString::fromLocal8Bit(argv[0]);
+        const QFileInfo fi(argv0);
+        if (fi.isAbsolute() || argv0.contains(QLatin1Char('/'))) {
+            const QString canonical = fi.canonicalFilePath();
+            if (!canonical.isEmpty())
+                return canonical;
+        }
+        const QString fromPath = QStandardPaths::findExecutable(argv0);
+        if (!fromPath.isEmpty())
+            return fromPath;
+    }
+
+    if (QCoreApplication::instance() != nullptr)
+        return QCoreApplication::applicationFilePath();
+
+    return QString();
+}
+#endif
+
 }
 
 int main(int argc, char *argv[]) {
@@ -144,7 +178,8 @@ int main(int argc, char *argv[]) {
             if (!dbusRunSession.isEmpty())
                 arguments << dbusRunSession << QStringLiteral("--");
         }
-        arguments << env << QStringLiteral("BCDSCRIBE_ELEVATED=1");
+        arguments << (env.isEmpty() ? QStringLiteral("env") : env)
+                  << QStringLiteral("BCDSCRIBE_ELEVATED=1");
         arguments.append(QStringLiteral("BCDSCRIBE_USER_CONFIG_HOME=%1")
                              .arg(configDirectory));
         const QStringList displayVariables = {
@@ -169,19 +204,31 @@ int main(int argc, char *argv[]) {
             if (variable == QStringLiteral("DBUS_SESSION_BUS_ADDRESS") &&
                 sessionBusAddress.isEmpty())
                 continue;
-            if (qEnvironmentVariableIsSet(variable.toLocal8Bit().constData()))
-                arguments.append(variable + QLatin1Char('=') +
-                                 qEnvironmentVariable(variable.toLocal8Bit().constData()));
+            const QByteArray varName = variable.toLocal8Bit();
+            if (qEnvironmentVariableIsSet(varName.constData())) {
+                const QString value = qEnvironmentVariable(varName.constData());
+                if (!value.isEmpty())
+                    arguments.append(variable + QLatin1Char('=') + value);
+            }
         }
 
-        QString executable = qEnvironmentVariable("APPIMAGE");
-        if (!executable.isEmpty()) {
+        const QString appImage = qEnvironmentVariable("APPIMAGE").trimmed();
+        if (!appImage.isEmpty())
             arguments.append(QStringLiteral("APPIMAGE_EXTRACT_AND_RUN=1"));
-        } else {
-            executable = QCoreApplication::applicationFilePath();
+
+        const QString executable = resolveCurrentExecutable(argc, argv);
+        if (executable.isEmpty()) {
+            QMessageBox::critical(nullptr, "Administrator authorization failed",
+                                  "Could not determine the BCDScribe executable path.");
+            return 1;
         }
         arguments.append(executable);
         arguments.append(originalArguments);
+
+        arguments.erase(
+            std::remove_if(arguments.begin(), arguments.end(),
+                           [](const QString &arg) { return arg.isEmpty(); }),
+            arguments.end());
 
         if (!QProcess::startDetached(pkexec, arguments, QDir::currentPath())) {
             QMessageBox::critical(nullptr, "Administrator authorization failed",
