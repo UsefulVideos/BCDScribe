@@ -226,7 +226,12 @@ find_matching_pkg() {
     local dir="$1"
     local ver="$2"
     [[ -n "$ver" ]] || return 0
-    ls -t "$dir"/bcdscribe-git-"${ver}"-*.pkg.tar.zst "$REPOSITORY_DIR"/dist/bcdscribe-git-"${ver}"-*.pkg.tar.zst 2>/dev/null | head -n 1 || true
+    ls -t \
+        "$dir"/bcdscribe-git-"${ver}"-*.pkg.tar.* \
+        "$dir"/bcdscribe-git-"${ver}".r*.pkg.tar.* \
+        "$REPOSITORY_DIR"/dist/bcdscribe-git-"${ver}"-*.pkg.tar.* \
+        "$REPOSITORY_DIR"/dist/bcdscribe-git-"${ver}".r*.pkg.tar.* \
+        2>/dev/null | head -n 1 || true
 }
 
 if [[ -z "$PKG_PATH" ]]; then
@@ -246,7 +251,8 @@ fi
 
 if [[ -n "$PKG_PATH" && -f "$PKG_PATH" ]]; then
     PKG_BASENAME="$(basename "$PKG_PATH")"
-    if [[ "$PKG_BASENAME" != bcdscribe-git-"${RELEASE_PKG_VER}"-* ]]; then
+    if [[ "$PKG_BASENAME" != bcdscribe-git-"${RELEASE_PKG_VER}"-* &&
+          "$PKG_BASENAME" != bcdscribe-git-"${RELEASE_PKG_VER}".r* ]]; then
         printf 'Error: Arch package %s does not match release version %s.\n' \
             "$PKG_BASENAME" "$RELEASE_PKG_VER" >&2
         exit 1
