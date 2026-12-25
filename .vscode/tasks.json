@@ -3,8 +3,26 @@
     "tasks": [
         {
             "type": "shell",
+            "label": "Clean Prebuilt Binaries",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "command": "bash -lc 'set -euo pipefail; rm -rf build build-mingw64 dist/BCDScribe-x86_64.AppImage dist/BCDScribe-x86_64.exe dist/BCDScribe.exe dist/BCDScribe-x86_64-windows.zip dist/bcdscribe-git-*.pkg.tar.*'",
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        },
+        {
+            "type": "shell",
             "label": "Build BCDScribe (Linux + Windows)",
             "dependsOn": [
+                "Clean Prebuilt Binaries",
                 "Configure & Build BCDScribe",
                 "Configure & Build BCDScribe (MinGW-w64)"
             ],
