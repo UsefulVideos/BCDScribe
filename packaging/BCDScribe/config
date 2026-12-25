@@ -1,0 +1,9 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = true
+[remote "origin"]
+	url = file:///media/Backup/C_Projects/BCDScribe
+	tagOpt = --no-tags
+	fetch = +refs/*:refs/*
+	mirror = true

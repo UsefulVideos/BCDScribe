@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/packaging/src/build",
+  "command": "/usr/bin/c++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DBCDSCRIBE_HAVE_HIVEX=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/include -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtWidgets -march=native -O3 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection -Wp,-D_GLIBCXX_ASSERTIONS -flto=auto -O3 -DNDEBUG -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.o -c /media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/mocs_compilation.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/mocs_compilation.cpp",
+  "output": "/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/packaging/src/build",
+  "command": "/usr/bin/c++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DBCDSCRIBE_HAVE_HIVEX=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/include -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtWidgets -march=native -O3 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection -Wp,-D_GLIBCXX_ASSERTIONS -flto=auto -O3 -DNDEBUG -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/BCDScribe.dir/main.cpp.o -c /media/Backup/C_Projects/BCDScribe/packaging/src/BCDScribe/main.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/packaging/src/BCDScribe/main.cpp",
+  "output": "/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/BCDScribe.dir/main.cpp.o"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/packaging/src/build",
+  "command": "/usr/bin/c++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DBCDSCRIBE_HAVE_HIVEX=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/include -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtWidgets -march=native -O3 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection -Wp,-D_GLIBCXX_ASSERTIONS -flto=auto -O3 -DNDEBUG -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/BCDScribe.dir/console.cpp.o -c /media/Backup/C_Projects/BCDScribe/packaging/src/BCDScribe/console.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/packaging/src/BCDScribe/console.cpp",
+  "output": "/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/BCDScribe.dir/console.cpp.o"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/packaging/src/build",
+  "command": "/usr/bin/c++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DBCDSCRIBE_HAVE_HIVEX=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/include -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtWidgets -march=native -O3 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection -Wp,-D_GLIBCXX_ASSERTIONS -flto=auto -O3 -DNDEBUG -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/BCDScribe.dir/mainwindow.cpp.o -c /media/Backup/C_Projects/BCDScribe/packaging/src/BCDScribe/mainwindow.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/packaging/src/BCDScribe/mainwindow.cpp",
+  "output": "/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/BCDScribe.dir/mainwindow.cpp.o"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/packaging/src/build",
+  "command": "/usr/bin/c++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DBCDSCRIBE_HAVE_HIVEX=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/include -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtWidgets -march=native -O3 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection -Wp,-D_GLIBCXX_ASSERTIONS -flto=auto -O3 -DNDEBUG -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/BCDScribe.dir/bcddevice.cpp.o -c /media/Backup/C_Projects/BCDScribe/packaging/src/BCDScribe/bcddevice.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/packaging/src/BCDScribe/bcddevice.cpp",
+  "output": "/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/BCDScribe.dir/bcddevice.cpp.o"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/packaging/src/build",
+  "command": "/usr/bin/c++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DBCDSCRIBE_HAVE_HIVEX=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/include -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtWidgets -march=native -O3 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection -Wp,-D_GLIBCXX_ASSERTIONS -flto=auto -O3 -DNDEBUG -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/BCDScribe.dir/vhddevice.cpp.o -c /media/Backup/C_Projects/BCDScribe/packaging/src/BCDScribe/vhddevice.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/packaging/src/BCDScribe/vhddevice.cpp",
+  "output": "/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/BCDScribe.dir/vhddevice.cpp.o"
+},
+{
+  "directory": "/media/Backup/C_Projects/BCDScribe/packaging/src/build",
+  "command": "/usr/bin/c++ -DBCDSCRIBE_GITHUB_REPOSITORY=\\\"UsefulVideos/BCDScribe\\\" -DBCDSCRIBE_HAVE_HIVEX=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/include -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtWidgets -march=native -O3 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection -Wp,-D_GLIBCXX_ASSERTIONS -flto=auto -O3 -DNDEBUG -std=gnu++17 -mno-direct-extern-access -o CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.o -c /media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp",
+  "file": "/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp",
+  "output": "/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.o"
+}
+]

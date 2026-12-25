@@ -1,0 +1,12 @@
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/BCDScribe.dir
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/build_appimage.dir
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/git_update.dir
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/github_release.dir
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/edit_cache.dir
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/rebuild_cache.dir
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/list_install_components.dir
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/install.dir
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/install/local.dir
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/install/strip.dir
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/BCDScribe_autogen_timestamp_deps.dir
+/media/Backup/C_Projects/BCDScribe/packaging/src/build/CMakeFiles/BCDScribe_autogen.dir

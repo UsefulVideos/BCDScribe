@@ -1,0 +1,15 @@
+# ninja log v7
+2	415	1798203251813702009	BCDScribe_autogen/timestamp	f16d693986a289b0
+2	415	1798203251813702009	BCDScribe_autogen/mocs_compilation.cpp	f16d693986a289b0
+2	415	1798203251813702009	/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/timestamp	f16d693986a289b0
+2	415	1798203251813702009	/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/mocs_compilation.cpp	f16d693986a289b0
+416	434	1798203251840702371	BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp	6e743c05d765e895
+416	434	1798203251840702371	/media/Backup/C_Projects/BCDScribe/packaging/src/build/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp	6e743c05d765e895
+435	480	1798203251845038411	CMakeFiles/BCDScribe.dir/BCDScribe_autogen/EWIEGA46WW/qrc_resources.cpp.o	64d636193c16867c
+435	4939	1798203251844599824	CMakeFiles/BCDScribe.dir/bcddevice.cpp.o	97c9b01fdaf1db1a
+434	6674	1798203251842702398	CMakeFiles/BCDScribe.dir/BCDScribe_autogen/mocs_compilation.cpp.o	408359afaecec226
+434	7216	1798203251844055967	CMakeFiles/BCDScribe.dir/console.cpp.o	974d0a4eea0ca567
+434	7937	1798203251843792256	CMakeFiles/BCDScribe.dir/main.cpp.o	c8be4ac602779cdb
+435	8118	1798203251844845569	CMakeFiles/BCDScribe.dir/vhddevice.cpp.o	1f70fc99504671e6
+435	11970	1798203251844324488	CMakeFiles/BCDScribe.dir/mainwindow.cpp.o	f7038043d4ad9556
+11971	20778	1798203263380279417	BCDScribe	fb4ceebb09b1cba6

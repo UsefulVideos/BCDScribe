@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec pkexec env QT_QPA_PLATFORM=xcb DISPLAY="$DISPLAY" XAUTHORITY="$XAUTHORITY" /usr/bin/BCDScribe "$@"

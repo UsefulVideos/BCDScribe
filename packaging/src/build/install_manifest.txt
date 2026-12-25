@@ -1,0 +1,3 @@
+/usr/bin/BCDScribe
+/usr/share/applications/BCDScribe.desktop
+/usr/share/icons/hicolor/scalable/apps/BCDScribe.svg
