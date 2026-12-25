@@ -207,8 +207,36 @@ if [[ -n "$EXE_PATH" && -f "$EXE_PATH" ]] && command -v zip >/dev/null 2>&1; the
     fi
 fi
 
+# Rebuild Arch package on demand if missing or stale for the release commit/tag
+EXPECTED_PKG_VER="$(git -C "$REPOSITORY_DIR" describe --long --tags --abbrev=7 2>/dev/null \
+    | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g' || true)"
 if [[ -z "$PKG_PATH" ]]; then
-    PKG_PATH="$(ls -t "$REPOSITORY_DIR"/packaging/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
+    if [[ -n "$EXPECTED_PKG_VER" ]]; then
+        PKG_PATH="$(ls -t "$REPOSITORY_DIR"/packaging/bcdscribe-git-"${EXPECTED_PKG_VER}"-*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
+    fi
+    if [[ -z "$PKG_PATH" ]] && (( ! DRY_RUN )) && command -v makepkg >/dev/null 2>&1; then
+        PKG_DIR="$REPOSITORY_DIR/packaging"
+        (
+            cd "$PKG_DIR"
+            rm -rf src pkg
+            makepkg -Cf --noconfirm
+            cp -f ./*.pkg.tar.* "$REPOSITORY_DIR/dist/" 2>/dev/null || true
+        )
+        if [[ -n "$EXPECTED_PKG_VER" ]]; then
+            PKG_PATH="$(ls -t "$PKG_DIR"/bcdscribe-git-"${EXPECTED_PKG_VER}"-*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
+        fi
+        if [[ -z "$PKG_PATH" ]]; then
+            PKG_PATH="$(ls -t "$PKG_DIR"/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
+        fi
+    fi
+    if [[ -z "$PKG_PATH" ]]; then
+        PKG_PATH="$(ls -t "$REPOSITORY_DIR"/packaging/*.pkg.tar.zst 2>/dev/null | head -n 1 || true)"
+    fi
+fi
+
+if [[ -n "$PKG_PATH" && -n "$EXPECTED_PKG_VER" ]] && [[ "$(basename "$PKG_PATH")" != bcdscribe-git-"${EXPECTED_PKG_VER}"-* ]]; then
+    printf 'Warning: Arch package %s does not match expected version %s for %s.\n' \
+        "$(basename "$PKG_PATH")" "$EXPECTED_PKG_VER" "$NEXT_TAG" >&2
 fi
 
 ASSETS=()

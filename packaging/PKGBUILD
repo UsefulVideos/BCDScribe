@@ -1,6 +1,6 @@
 # Maintainer: UsefulVideos
 pkgname=bcdscribe-git
-pkgver=0.1.48.r1.gb815d9e
+pkgver=0.1.52.r0.gb4d46bf
 pkgrel=1
 pkgdesc="Windows BCD store and VHD editor for Linux"
 arch=('x86_64')

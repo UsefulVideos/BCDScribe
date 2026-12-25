@@ -17,3 +17,4 @@
 *.pkg.tar.*
 /BCDScribe
 /build-appimage-Ninja/
+/packaging/BCDScribe/
